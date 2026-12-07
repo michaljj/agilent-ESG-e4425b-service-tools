@@ -1,0 +1,14 @@
+================================================================================
+
+       TEST 9:  RE FM Scale Dac Offset Cal        [ TEST09 ]          
+
+       ACTION;
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  HOOKUP                            **    **    **      NON  NO   ALL
+   2.  CAL                               50    205   DAC#    NON  NO   ALL
+   3.  VERIFY                            -500  500   Hz      NON  NO   ALL
+   4.  STORE                             **    **    **      NON  NO   ALL
+
+================================================================================

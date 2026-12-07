@@ -1,0 +1,17 @@
+==============================================================================
+
+       TEST 18:  FN - FM/PM OB Cal & Delay Pot       [ TEST29 ]          
+
+         ACTION;RATE_KHZ;DEV_KHZ_RAD
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+    1.  HOOKUP;0;0                        **    **    **      ALL  NO   ALL
+    2.  FM_FN_COARSE;4;15                 0.5   **    P/F     ALL  NO   ALL
+    3.  FM_YO_COARSE;100;37               0.5   **    P/F     ALL  NO   ALL
+    4.  FM_FN_FINE;4;37                   0.5   **    P/F     ALL  NO   ALL
+    5.  FM_YO_FINE;100;1000               0.5   **    P/F     ALL  NO   ALL
+    6.  PM1_FN_NORMAL_BW;4;10             0.5   **    P/F     ALL  NO   ALL
+    7.  PM2_FN_WIDE_BW;4;1                0.5   **    P/F     ALL  NO   ALL
+    8.  STORE;0;0                         **    **    **      ALL  NO   ALL
+==============================================================================

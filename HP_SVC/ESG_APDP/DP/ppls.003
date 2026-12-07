@@ -1,0 +1,52 @@
+================================================================================
+
+       TEST 5:   Pulse ON/OFF Ratio            [ TEST20 ]          
+
+       MEASUREMENT$;MOD_TYPE$;VERNIER$;RF FREQ (MHZ)                   
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  PULSE_ON/OFF_HKUP;0;0;0            **     **   **      **   **    ALL
+   2.  ON/OFF RATIO;STD;HI;.25            80     **   dB      NON  NO    ALL   
+   3.  ON/OFF RATIO;STD;HI;10             80     **   dB      NON  NO    ALL   
+   4.  ON/OFF RATIO;STD;HI;251            80     **   dB      NON  NO    ALL   
+   5.  ON/OFF RATIO;STD;HI;500            80     **   dB      NON  NO    ALL   
+   6.  ON/OFF RATIO;STD;HI;1000           80     **   dB      NON  NO    ALL   
+   7.  ON/OFF RATIO;STD;HI;1500           80     **   dB      NON  NO    ALL   
+   8.  ON/OFF RATIO;STD;HI;2000           80     **   dB      NON  NO    ALL   
+   9.  ON/OFF RATIO;STD;HI;2500           80     **   dB      NON  NO    ALL   
+  10.  ON/OFF RATIO;STD;HI;2750           80     **   dB      NON  NO    ALL   
+  11.  ON/OFF RATIO;STD;HI;3000           80     **   dB      NON  NO    ALL   
+  12.  ON/OFF RATIO;STD;LO;.25            80     **   dB      NON  NO    ALL   
+  13.  ON/OFF RATIO;STD;LO;10             80     **   dB      NON  NO    ALL   
+  14.  ON/OFF RATIO;STD;LO;251            80     **   dB      NON  NO    ALL   
+  15.  ON/OFF RATIO;STD;LO;500            80     **   dB      NON  NO    ALL   
+  16.  ON/OFF RATIO;STD;LO;1000           80     **   dB      NON  NO    ALL   
+  17.  ON/OFF RATIO;STD;LO;1500           80     **   dB      NON  NO    ALL   
+  18.  ON/OFF RATIO;STD;LO;2000           80     **   dB      NON  NO    ALL   
+  19.  ON/OFF RATIO;STD;LO;2500           80     **   dB      NON  NO    ALL   
+  20.  ON/OFF RATIO;STD;LO;2750           80     **   dB      NON  NO    ALL   
+  21.  ON/OFF RATIO;STD;LO;3000           80     **   dB      NON  NO    ALL   
+  22.  ON/OFF RATIO;PERF;HI;.25           80     **   dB      NON  NO    2TO   
+  23.  ON/OFF RATIO;PERF;HI;10            80     **   dB      NON  NO    2TO   
+  24.  ON/OFF RATIO;PERF;HI;251           80     **   dB      NON  NO    2TO   
+  25.  ON/OFF RATIO;PERF;HI;500           80     **   dB      NON  NO    2TO   
+  26.  ON/OFF RATIO;PERF;HI;1000          80     **   dB      NON  NO    2TO   
+  27.  ON/OFF RATIO;PERF;HI;1500          80     **   dB      NON  NO    2TO   
+  28.  ON/OFF RATIO;PERF;HI;2000          80     **   dB      NON  NO    2TO   
+  29.  ON/OFF RATIO;PERF;HI;2500          70     **   dB      NON  NO    2TO   
+  30.  ON/OFF RATIO;PERF;HI;2750          70     **   dB      NON  NO    2TO   
+  31.  ON/OFF RATIO;PERF;HI;3000          70     **   dB      NON  NO    2TO   
+  32.  ON/OFF RATIO;PERF;LO;.25           80     **   dB      NON  NO    2TO   
+  33.  ON/OFF RATIO;PERF;LO;10            80     **   dB      NON  NO    2TO   
+  34.  ON/OFF RATIO;PERF;LO;251           80     **   dB      NON  NO    2TO   
+  35.  ON/OFF RATIO;PERF;LO;500           80     **   dB      NON  NO    2TO   
+  36.  ON/OFF RATIO;PERF;LO;1000          80     **   dB      NON  NO    2TO   
+  37.  ON/OFF RATIO;PERF;LO;1500          80     **   dB      NON  NO    2TO   
+  38.  ON/OFF RATIO;PERF;LO;2000          80     **   dB      NON  NO    2TO   
+  39.  ON/OFF RATIO;PERF;LO;2500          70     **   dB      NON  NO    2TO   
+  40.  ON/OFF RATIO;PERF;LO;2750          70     **   dB      NON  NO    2TO   
+  41.  ON/OFF RATIO;PERF;LO;3000          70     **   dB      NON  NO    2TO   
+  42.  STORE;0;0;0                        **     **   **      **   **    ALL   
+
+================================================================================

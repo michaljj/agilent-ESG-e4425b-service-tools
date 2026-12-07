@@ -1,0 +1,31 @@
+================================================================================
+
+       TEST 1:   DCFM FREQ OFFSET TEST               [ TEST90 ]          
+
+       MEASUREMENT$;RF FREQ (MHZ);DEVIATION (KHZ)   
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  DCFM_OFF_HKUP;0;0                  **    **   **      **   **    ALL
+   2.  CAL_DCFM;150;1                     **    **   **      **   **    ALL
+   3.  MEAS;150;1                         0    0.1   %       NON  NO    ALL
+   4.  CAL_DCFM;500;1                     **    **   **      **   **    ALL
+   5.  MEAS;500;1                         0    0.1   %       NON  NO    ALL  
+   6.  CAL_DCFM;1000;1                    **    **   **      **   **    ALL
+   7.  MEAS;1000;1                        0    0.1   %       NON  NO    ALL   
+   8.  CAL_DCFM;1500;1                    **    **   **      **   **    ALL
+   9.  MEAS;1500;1                        0    0.1   %       NON  NO    ALL   
+  10.  CAL_DCFM;2000;1                    **    **   **      **   **    ALL
+  11.  MEAS;2000;1                        0    0.1   %       NON  NO    ALL   
+  12.  CAL_DCFM;150;1000                  **    **   **      **   **    ALL
+  13.  MEAS;150;1000                      0    0.1   %       NON  NO    ALL   
+  14.  CAL_DCFM;500;500                   **    **   **      **   **    ALL
+  15.  MEAS;500;500                       0    0.1   %       NON  NO    ALL   
+  16.  CAL_DCFM;1000;1000                 **    **   **      **   **    ALL
+  17.  MEAS;1000;1000                     0    0.1   %       NON  NO    ALL   
+  18.  CAL_DCFM;1500;200                  **    **   **      **   **    ALL
+  19.  MEAS;1500;200                      0    0.1   %       NON  NO    ALL   
+  20.  CAL_DCFM;2000;200                  **    **   **      **   **    ALL
+  21.  MEAS;2000;200                      0    0.1   %       NON  NO    ALL   
+  22.  STORE;0;0                          **    **   **      **   **    ALL
+********************************************************************************

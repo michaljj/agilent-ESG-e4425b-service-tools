@@ -1,0 +1,14 @@
+=============================================================================
+
+       TEST 26:  RE - LF Output Calibration          [ TEST26 ]          
+
+       MEASUREMENT$;                                                    
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  ------
+   1.  LF_OUTPUT_HKUP                    **    **    **      NON  NO   ALL
+   2.  LF_OUTPUT_CAL                     2000  4095  DAC #   NON  NO   ALL
+   3.  STORE                             **    **    **      NON  NO   ALL
+
+
+=============================================================================

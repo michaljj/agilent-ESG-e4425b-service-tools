@@ -1,0 +1,53 @@
+=============================================================================
+
+       TEST 2:   Harmonics (normal mode)             [ TEST10 ]          
+
+       MEASUREMENT$;VERNIER$;FREQ(MHZ);HARM_NO                         
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  HARM_HKUP;0;0;0                    **   **    **      **   **    **
+   2.  HARM;HI;.25;2                      **   -30   dBc     NON  NO    ALL   
+   3.  HARM;HI;.5;2                       **   -30   dBc     NON  NO    ALL   
+   4.  HARM;HI;5;2                        **   -30   dBc     NON  NO    ALL   
+   5.  HARM;HI;20;2                       **   -30   dBc     NON  NO    ALL   
+   6.  HARM;HI;60;2                       **   -30   dBc     NON  NO    ALL   
+   7.  HARM;HI;100;2                      **   -30   dBc     NON  NO    ALL   
+   8.  HARM;HI;140;2                      **   -30   dBc     NON  NO    ALL   
+   9.  HARM;HI;180;2                      **   -30   dBc     NON  NO    ALL   
+  10.  HARM;HI;220;2                      **   -30   dBc     NON  NO    ALL   
+  11.  HARM;HI;250;2                      **   -30   dBc     NON  NO    ALL   
+  12.  HARM;HI;290;2                      **   -30   dBc     NON  NO    ALL   
+  13.  HARM;HI;330;2                      **   -30   dBc     NON  NO    ALL   
+  14.  HARM;HI;370;2                      **   -30   dBc     NON  NO    ALL   
+  15.  HARM;HI;410;2                      **   -30   dBc     NON  NO    ALL   
+  16.  HARM;HI;450;2                      **   -30   dBc     NON  NO    ALL   
+  17.  HARM;HI;490;2                      **   -30   dBc     NON  NO    ALL   
+  18.  HARM;HI;540;2                      **   -30   dBc     NON  NO    ALL   
+  19.  HARM;HI;620;2                      **   -30   dBc     NON  NO    ALL   
+  20.  HARM;HI;700;2                      **   -30   dBc     NON  NO    ALL   
+  21.  HARM;HI;780;2                      **   -30   dBc     NON  NO    ALL   
+  22.  HARM;HI;860;2                      **   -30   dBc     NON  NO    ALL   
+  23.  HARM;HI;940;2                      **   -30   dBc     NON  NO    ALL   
+  24.  HARM;HI;1025;2                     **   -30   dBc     NON  NO    ALL   
+  25.  HARM;HI;1125;2                     **   -30   dBc     NON  NO    ALL   
+  26.  HARM;HI;1225;2                     **   -30   dBc     NON  NO    ALL   
+  27.  HARM;HI;1325;2                     **   -30   dBc     NON  NO    ALL   
+  28.  HARM;HI;1425;2                     **   -30   dBc     NON  NO    ALL   
+  29.  HARM;HI;1525;2                     **   -30   dBc     NON  NO    ALL   
+  30.  HARM;HI;1625;2                     **   -30   dBc     NON  NO    ALL   
+  31.  HARM;HI;1725;2                     **   -30   dBc     NON  NO    ALL   
+  32.  HARM;HI;1825;2                     **   -30   dBc     NON  NO    ALL   
+  33.  HARM;HI;1625;2                     **   -30   dBc     NON  NO    ALL   
+  34.  HARM;HI;1725;2                     **   -30   dBc     NON  NO    ALL   
+  35.  HARM;HI;1825;2                     **   -30   dBc     NON  NO    ALL   
+  36.  HARM;HI;1925;2                     **   -30   dBc     NON  NO    ALL   
+  37.  HARM;LO;.5;2                       **   -30   dBc     NON  NO    ALL   
+  38.  HARM;LO;5;2                        **   -30   dBc     NON  NO    ALL   
+  39.  HARM;LO;40;2                       **   -30   dBc     NON  NO    ALL   
+  40.  HARM;LO;80;2                       **   -30   dBc     NON  NO    ALL   
+  41.  HARM;LO;120;2                      **   -30   dBc     NON  NO    ALL   
+  42.  HARM;LO;200;2                      **   -30   dBc     NON  NO    ALL   
+  43.  HARM;LO;250;2                      **   -30   dBc     NON  NO    ALL   
+  44.  STORE;0;0;0                        **   **    **      **   **    **
+================================================================================

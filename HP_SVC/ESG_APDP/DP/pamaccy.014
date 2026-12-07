@@ -1,0 +1,29 @@
+=============================================================================       
+       TEST 4:   INTERNAL AM ACC.                    [ TEST04 ]         
+
+       TEST_TYPE$;VERNIER;FREQ(MHz);DEV;RATE;PATH$;SOURCE$             
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  AM_ACC_HKUP;0;0;0;0;0;0           **     **     **      **   **   ALL
+   2.  ACC;HI;200;30;1;AM1;INT_MOD       27.2   32.8   %       ALL  NO   ALL    
+   3.  ACC;HI;200;90;1;AM1;INT_MOD       83.6   96.4   %       ALL  NO   ALL    
+   4.  ACC;HI;300;30;1;AM1;INT_MOD       27.2   32.8   %       ALL  NO   ALL    
+   5.  ACC;HI;300;90;1;AM1;INT_MOD       83.6   96.4   %       ALL  NO   ALL    
+   6.  ACC;HI;501;30;1;AM1;INT_MOD       27.2   32.8   %       ALL  NO   ALL    
+   7.  ACC;HI;501;90;1;AM1;INT_MOD       83.6   96.4   %       ALL  NO   ALL    
+   8.  ACC;HI;1000;30;1;AM1;INT_MOD      27.2   32.8   %       ALL  NO   ALL    
+   9.  ACC;HI;1000;90;1;AM1;INT_MOD      83.6   96.4   %       ALL  NO   ALL    
+  10.  AM_ACC_1;0;0;0;0;0;0              **     **     **      **   **   ALL
+  11.  ACC;HI;1500;30;1;AM1;INT_MOD      27.2   32.8   %       ALL  NO   ALL    
+  12.  ACC;HI;1500;90;1;AM1;INT_MOD      83.6   96.4   %       ALL  NO   ALL    
+  13.  ACC;HI;2000;30;1;AM1;INT_MOD      27.2   32.8   %       ALL  NO   ALL    
+  14.  ACC;HI;2000;90;1;AM1;INT_MOD      83.6   96.4   %       ALL  NO   ALL    
+  15.  ACC;HI;2500;30;1;AM1;INT_MOD      27.2   32.8   %       ALL  NO   ALL    
+  16.  ACC;HI;2500;90;1;AM1;INT_MOD      83.6   96.4   %       ALL  NO   ALL    
+  17.  AM_ACC_2;0;0;0;0;0;0              **     **     **      **   **   ALL
+  18.  ACC;HI;3000;30;1;AM1;INT_MOD      27.2   32.8   %       ALL  NO   ALL  
+  19.  ACC;HI;3000;90;1;AM1;INT_MOD      83.6   96.4   %       ALL  NO   ALL    
+  20.  STORE;0;0;0;0;0;0                 **     **     **      **   **   ALL
+
+================================================================================

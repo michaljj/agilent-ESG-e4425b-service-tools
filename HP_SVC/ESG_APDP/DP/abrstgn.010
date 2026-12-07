@@ -1,0 +1,13 @@
+================================================================================
+
+   TEST(ET199):  SD - LINEAR BURST AUDIO PATH GAIN CAL    [ TEST21 ]
+
+   MEASUREMENT$;
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  BURST_GAIN_CAL_HKUP               **    **    **      NON  NO   ALL
+   2.  BURST_GAIN_CAL                    3500  4095  DAC     NON  NO   ALL
+   3.  STORE                             **    **    **      NON  NO   ALL
+
+ ================================================================================

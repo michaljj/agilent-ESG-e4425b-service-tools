@@ -1,0 +1,22 @@
+================================================================================
+
+       TEST 10:  AM FLATNESS                         [ TEST08 ]          
+
+       TEST$;VERN$;FREQ(MHz);DEPTH;RATE(KHz);SOUR$;COUP$;PATH$         
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  AM_BW_HKUP;0;0;0;0;0;0;0          **    **    **      **   **   ALL
+   2.  FLT;HI;.501;30;2;EXT1;AC;AM1      -3    +3    dB      ALL  NO   ALL    
+   3.  FLT;HI;.501;90;2;EXT1;AC;AM1      -3    +3    dB      ALL  NO   ALL    
+   4.  FLT;HI;.501;30;10;EXT1;AC;AM1     -3    +3    dB      ALL  NO   ALL    
+   5.  FLT;HI;.501;90;10;EXT1;AC;AM1     -3    +3    dB      ALL  NO   ALL    
+   6.  FLT;HI;400;90;2;EXT1;AC;AM1       -3    +3    dB      ALL  NO   ALL    
+   7.  FLT;HI;400;90;10;EXT1;AC;AM1      -3    +3    dB      ALL  NO   ALL    
+   8.  FLT;HI;1000;90;2;EXT1;AC;AM1      -3    +3    dB      ALL  NO   ALL    
+   9.  FLT;HI;1000;90;10;EXT1;AC;AM1     -3    +3    dB      ALL  NO   ALL    
+  10   AM_BW_1;0;0;0;0;0;0;0             **    **    **      **   **   ALL
+  11.  FLT;HI;3000;90;2;EXT1;AC;AM1      -3    +3    dB      ALL  NO   ALL    
+  12.  FLT;HI;3000;90;10;EXT1;AC;AM1     -3    +3    dB      ALL  NO   ALL    
+  13.  STORE;0;0;0;0;0;0;0               **    **    **      **   **   ALL
+================================================================================

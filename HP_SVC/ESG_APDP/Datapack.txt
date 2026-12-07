@@ -1,0 +1,193 @@
+#INTERNAL FM ACCURACY
+pfmaccy.000
+#INTERNAL FM DISTORTION
+pfmdist.012
+pfmdist.017
+#INTERNAL AM Accuracy
+pamaccy.012
+pamaccy.013
+pamaccy.014
+pamaccy.015
+#INTERNAL AM DISTORTION
+pamdist.012	
+pamdist.013
+pamdist.014
+pamdist.015
+#PHASE MODULATION ACCURACY		
+ppmaccy.000
+#PHASE MODULATION DISTORTION				
+ppmdis.012
+ppmdis.017
+#FM FREQUENCY RESPONSE
+pfmfrsp.000
+#AM FREQUENCY RESPONSE
+pamfrsp.014
+pamfrsp.015
+pamfrsp.016
+#PHASE MODULATION FREQUENCY RESPONSE
+ppmfrsp.000
+#DCFM FREQUENCY OFFSET
+pdcfm.012
+pdcfm.013
+pdcfm.014
+pdcfm.015
+#RESIDUAL FM                    //FALCON ONLY, MANUAL TEST IN MIDGEN
+#presfm.012
+#presfm.013
+#presfm.014
+#presfm.015
+#HARMONICS
+phar.012
+phar.013
+phar.014
+phar.015
+#SUBHARMONICS                 //FALCON ONLY
+#pshar.013
+#pshar.014
+#pshar.015
+#NONHARMONICS				
+pnhar.012
+pnhar.013
+pnhar.014
+pnhar.015
+#POWER LEVEL ACCURACY 
+ppla_vsa.012
+ppla_vsa.013
+ppla_vsa.014
+ppla_vsa.015
+#LNF POWER lEVEL ACCURACY verify     //DON'T KNOW about this test 
+#TIMEBASE AGING TEST                //MANUAL TEST
+#DIGITAL MODULATION POWER LEVEL ACCURACY
+pdmpla.005
+pdmpla.006
+pdmpla.007
+pdmpla.008
+#DIGITAL MODULATION RF QUALITY
+pdmrfq.005
+pdmrfq.011
+#Custom DIG RF MOD QUALITY(UN8)
+piqquadr.005
+piqquadr.006
+piqquadr.007
+piqquadr.008
+#I/Q MOD QUALITY(UN3/UN4/UN8)
+piqout.010
+#PULSE MODULATION ON/OFF RATIO
+ppls.001
+ppls.002
+ppls.003
+ppls.004
+ppls.005
+ppls.006
+ppls.007
+ppls.008
+#BURST MODULATION ON/OFF RATIO
+pbrst.005
+pbrst.006
+pbrst.007
+pbrst.008
+#CDMA (UN5)
+pacp.005
+pacp.010
+#ALT TIMESLOT PWR SETTLING TIME(UNA)
+paltpst.005
+paltpst.006
+paltpst.007
+paltpst.008
+#WIDEBAND CDMA (H99 and H97/H98)  
+pcdma.018
+#WIDEBAND CDMA (H99 and 100)  
+pcdma100.018
+#DUAL ARB VERIFY (UND)
+pdarb.010
+#PULSE RISE/FALL TIME
+prsefall.001
+prsefall.002
+prsefall.003
+prsefall.004
+#GSM LOOPBACK BER CHECK (300 & DIGITAL)              //FALCON ONLY
+#PGSMLOOP.010
+#Sampler/YO Driver Boards Check,
+psamyo.000
+#Frac N Board Check,
+pfracn.000
+#ADJUSTMENTS---------------------------------------------------------------
+#ANALOG BUS ADC CALIBRATION
+aabuscal.000
+#PRETUNE CALIBRATION NEW,                            //MIDGEN ONLY
+apretune.000
+#VCO BIAS POTENTIOMETER
+avcobias.000
+#LOCK ANGLE POTENTIOMETER NOT USED IN MIDGEN         //FALCON ONLY
+#alckang.000
+#INTERNAL SOURCE CALIBRATION
+aintsrc.000
+#Kv vs. FREQUENCY
+akvfrq.000
+#TIME BASE DAC CALIBRATION
+atbase.000
+#FM SCALE DAC OFFSET
+afmofs.000
+#FM PATH OFFSET
+afmpath.000
+#FM INBAND DAC OFFSET
+afmbndof.000
+#FM INVERTING AMP OFFSET
+afminv.000
+#FM1/2 PATH RATIO GAIN 
+afmrto.000
+#MODULATOR SOURCE RELATIVE GAIN
+amdsrcgn.000
+#FM OUT OF BAND                                    //FALCON ONLY
+#afmobnd.000
+#FM DELAY POTENTIOMETER                            //FALCON ONLY
+#afmdly.000
+#WIDE BANDWIDTH PHASE MODULATION                   //FALCON ONLY
+#awbwpm.000
+#FM/PM OB CAL & DELAY POT (Delay pot not adjusted) //MIDGEN ONLY
+afmlorte.000
+#FM/PM YO FREQUENCY COMP CALIBRATION               //MIDGEN ONLY
+ayofreq.000
+#DCFM
+adcfm.000
+#LOW FREQUENCY OUTPUT
+alfout.000
+#EXTERNAL INPUT PEAK DETECTOR
+apkdet.000
+#AUDIO PATH OFFSET
+aaudpth.000
+#BURST MODULATOR
+abrstmd.000
+#BURST AUDIO PATH GAIN                    //DIGITAL ONLY
+abrstgn.010
+#PRELEVEL                                 //DIGITAL ONLY
+aprelvl.010
+#PRELEVEL   //H10                         //FALCON ANALOG ONLY
+#aprelh10.009
+#VBLO MIXER BIAS
+avblomx.000
+#GAIN
+again.000
+#LNF GAIN ADJUST                       //MIDGEN ONLY
+alnfgain.000
+#ALC MODULATOR DRIVER BIAS
+aalcbias.000
+#ALC
+aalcadj.000
+#POWER LEVEL ACCURACY
+apla_vsa.000	
+#LEVEL METER
+alvlmtr.000
+#ALC MODULATOR FLATNESS
+aalcflt.000
+#IQ GAIN/OFFSET/QUADATURE            //DIGITAL ONLY
+aiqgain.010
+#IQ IMPAIRMENT                       //DIGITAL ONLY
+aiqquad.010
+#AM GAIN
+aamgn.000
+#BBG I/Q GAIN & OFFSET (UN3/UN4)      //TEST 04 DIGITAL ONLY, FRONT PANEL
+#abbigiq.010
+#ABUS MONITORING UTILITY
+uabus.000
+

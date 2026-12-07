@@ -1,0 +1,23 @@
+=============================================================================
+
+       TEST 10:  RE - FM Path Offset Cal             [ TEST10 ]          
+
+         ACTION;DEVICE
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  HOOKUP;0                      **    **    **      NON  NO   ALL
+   2.  FM1_EXT1_AC_;COUNTER          50    205   DAC#    NON  NO   ALL
+   3.  FM1_EXT1_DC_;COUNTER          50    205   DAC#    NON  NO   ALL
+   4.  FM1_EXT2_AC_;COUNTER          50    205   DAC#    NON  NO   ALL
+   5.  FM1_EXT2_DC_;COUNTER          50    205   DAC#    NON  NO   ALL
+   6.  FM1_INT_MOD_;COUNTER          50    205   DAC#    NON  NO   ALL
+   7.  FM1_OFF_OFST;COUNTER          50    205   DAC#    NON  NO   ALL
+   8.  FM2_EXT1_AC_;COUNTER          -20   20    DAC#    NON  NO   ALL
+   9.  FM2_EXT1_DC_;COUNTER          -20   20    DAC#    NON  NO   ALL
+  10.  FM2_EXT2_AC_;COUNTER          -20   20    DAC#    NON  NO   ALL
+  11.  FM2_EXT2_DC_;COUNTER          -20   20    DAC#    NON  NO   ALL
+  12.  FM2_INT_MOD_;COUNTER          -20   20    DAC#    NON  NO   ALL
+  13.  STORE;0                       **    **    **      NON  NO   ALL
+
+================================================================================

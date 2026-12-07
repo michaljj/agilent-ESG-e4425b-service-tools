@@ -1,0 +1,178 @@
+# ##################################################################
+[File Description]
+# $Id: hp_esg.cal 5.1 2000/09/05 22:17:21 anup Exp $
+
+# Date of last modification
+Timestamp= 19960801.080000
+
+# This file contains the ESG Support Software System
+# calibrations. It is in the windows INI file format.
+# Add comments to a section by beginning the comment
+# line with a '#' (35 Decimal). Blank lines are ignored.
+
+#==================================================================|
+# Calibration settings are in the section named                    |
+# [<section name>] where <section name> is a unique identifer      |
+# for the data. All the common settings for this cal data is       |
+# in this section. The default values are shown when switches      |
+# are optional and are not used.                                   |
+#------------------------------------------------------------------|
+DataFormat=<semicolon delimited description of data format>
+#   REQUIRED. The data format of the data in the section.
+#   Valid formats are:
+#       STRING[x]: Text used to specify the data (x is field size)
+#       REAL: A numeric floating point value
+#       INTEGER: An intetger value for data
+
+DataNames=<semicolon delimited names describing the data in each column>
+#   OPTIONAL. NOT CURRENTLY IMPLEMENTED IN CAL SYSTEM.
+
+UseDefaultIfNoCal=1
+#   OPTIONAL. When TRUE (non-zero), Allow cal system to use default
+#   values in section [<section name>:DEFAULT] if there is
+#   no cal in this file that matches Model_x and SerNum_x.
+
+AllowCalOutOfDate=0
+#   OPTIONAL. When TRUE (non-zero), Cal data is used even when out
+#   of date. When FALSE (zero), Error is returned and user is notified
+#   that cal is out of date with a dialog box.
+
+WarnIfDefaultUsed=0
+#   OPTIONAL. When TRUE (non-zero), Post warning to user if default used.
+
+#==================================================================|
+# Calibration data is found in a section named                     |
+# [<section name>:<identifier>] where <identifier>                 |
+# is either a sequential numeric value starting with 1             |
+# and is unique for the section name, or the word "DEFAULT"        |
+# to indicate that default calibrations are in the section.        |
+# The following switches are found in each cal data section.       |
+#------------------------------------------------------------------|
+CalDate= YYYYMMDD
+#   REQUIRED. The date and time the data in the section was updated.
+#   YYYY = Year, MM = Month, DD = Day
+
+CalDueDate= YYYYMMDD
+#   REQUIRED. The date and time the section needs to be redone.
+#   YYYY = Year, MM = Month, DD = Day
+
+Model_x = <model number of test equipment used in cal>
+#   REQUIRED. The 'x' is replaced with a numeric value to indicate
+#   a correspondance to the serial number switch
+
+SerNum_x = <serial number of equipment referanced in Model_x>
+#   REQUIRED. The 'x' is replaced with a numeric value to indicate
+#   a correspondance to the model number switch
+
+DataPoints=<number of data points in the section>
+#   REQUIRED. This is the last switch in the section and
+#   signals that the calibration data follows.
+#   Calibration data is in a semicolon delimited
+#   format similar to the data pack format.
+
+# ##################################################################
+[HP8663-HP8902]
+UseDefaultIfNoCal=1
+AllowCalOutOfDate=0
+WarnIfDefaultUsed=0
+DataFormat = String[6]; Real; Real
+DataNames=Bandwidth; Frequency(MHz); Residual FM (Hz)
+
+# ##################################################################
+[HP8663-HP8902:DEFAULT]
+# This data is used to compensate phase noise
+# in an HP8663/HP8902 system. This is the
+# default calibration that is applied when no
+# other calibration is available.
+#
+
+CalDate= 19960801
+CalDueDate= DEFAULT
+
+Model_1 = HP8663A
+SerNum_1 = DEFAULT
+#   The model number and serial number of the
+#   Synthesized Signal Generator used for the
+#   calibration data in this section. The model is
+#   typically HP8663A.
+
+Model_2 = HP8902a
+SerNum_2 = DEFAULT
+#   The model number and serial number of the
+#   Measuring Receiver used for the calibration
+#   data in this section. The model is typically
+#   an HP8901A or HP8902A.
+
+# 8663A Residual FM Cal Data
+# Bandwidth; Frequency(MHz); Residual FM (Hz)
+DataPoints=23
+ BW1; 10; 0.15
+ BW1; 100; 0.15
+ BW1; 500; 0.15
+ BW1; 600; 0.16
+ BW1; 700; 0.16
+
+ BW1; 800; 0.16
+ BW1; 900; 0.16
+ BW1; 1000; 0.17
+ BW1; 1100; 0.17
+ BW1; 1200; 0.17
+
+ BW1; 1300; 0.19
+ BW1; 1400; 0.2
+ BW1; 1500; 0.2
+ BW1; 1600; 0.2
+ BW1; 1700; 0.2
+
+ BW1; 1800; 0.2
+ BW1; 1900; 0.21
+ BW1; 2000; 0.21
+ BW1; 2100; 0.21
+ BW1; 2200; 0.21
+
+ BW1; 2300; 0.22
+ BW1; 2400; 0.22
+* BW1; 2500; 0.23
+
+# ##################################################################
+[HP8663-HP8902:1]
+# This data is used to compensate phase noise
+# in an HP8902/HP8663 system. This calibration
+# contains data generated by the user.
+
+CalDate=
+CalDueDate=
+Model_1 = HP8663A
+SerNum_1 =
+Model_2 = HP8902a
+SerNum_2 =
+DataPoints=
+
+# ##################################################################
+[POWER SENSOR]
+UseDefaultIfNoCal=0
+AllowCalOutOfDate=0
+WarnIfDefaultUsed=0
+DataFormat = Real; Real
+
+# ##################################################################
+[POWER SENSOR:1]
+CalDate= 19960813
+CalDueDate= 19970813
+
+Model_1 = 8482A
+SerNum_1 =3318A27217
+
+DataPoints=12
+0.1; 100.0
+0.3; 100.0
+1; 100.0
+3; 100.0
+10; 100.0
+30; 100.0
+100; 100.0
+300; 100.0
+1000; 100.0
+2000; 100.0
+3000; 100.0
+4200; 100.0

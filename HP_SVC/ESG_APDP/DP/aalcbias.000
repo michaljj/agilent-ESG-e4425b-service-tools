@@ -1,0 +1,13 @@
+================================================================================
+
+       TEST 10:  ET-199 ALC Mod Driver Bias Calibration     [ TEST10 ]
+
+       ACTION;
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  ALC_DRVR_BIAS_HKUP                **    **    **      NON  NO   ALL
+   2.  ALC_MOD_DRIVER_BIAS_CAL           **    **    **      NON  NO   ALL
+   3.  STORE                             **    **    **      NON  NO   ALL
+
+================================================================================

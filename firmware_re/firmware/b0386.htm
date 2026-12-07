@@ -1,0 +1,380 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta name="GENERATOR" content="Microsoft FrontPage 4.0">
+<meta name="ProgId" content="FrontPage.Editor.Document">
+<title>Agilent E44xxB ESG Signal Generator Firmware B</title>
+</head>
+
+<body>
+
+<h2 align="center"><a name="top"><font face="Arial">Agilent E44xxB ESG Signal
+Generator Firmware B.03.86<br>
+for Models E4400B, E4420B-E4426B, and E4430B-E4437B<br>
+that effects Options UN3, UN4, UN5, UN7, UN8, UN9, UND,<br>
+100, 101, 201, 202, and 300.<br>
+</font></a></h2>
+<p><font face="Arial">This document describes firmware B.03.86 released April
+29, 2002.</font></p>
+<hr color="#0000ff">
+<h3 align="center"><font face="Arial"><a href="#Enhancements">Enhancements</a><br>
+<a href="#Enhancement_Requirements">Enhancement Requirements for Option 300</a><br>
+<!-- <a href="#Bug Fixes">Improvements and Defects Fixed</a><BR> None in B.03.86 -->
+ <a href="#Hardware">Hardware Compatibility</a><br>
+<a href="#Info">Related Information</a></font></h3>
+<p align="center"><font face="Arial" size="2"><strong>NOTE:</strong> Features
+depend on installed hardware and software options in the E44xxB ESG signal
+generator.</font></p>
+<hr color="#0000ff">
+<h2 align="center"><a name="Enhancements"><font face="Arial">Enhancements</font></a></h2>
+<font face="Arial"><font SIZE="2">
+<ul>
+  <li><b>Added External Frame Trigger Capability to EDGE Loopback BER.</b>
+    <ul>
+      <li>Requires minimum hardware of Option 300 on E443xB ESG signal
+        generators.
+    </ul>
+  <li><b>Added SCCPCH Channel to Downlink</b>
+    <ul>
+      <li>This is a W-CDMA Specification Update to 3GPP 3.5 2001-03, Option 100
+        (Volume 2).
+      <li>Requires minimum hardware of Option 100 on E443xB ESG signal
+        generators.
+    </ul>
+  <li><b>Added Long Code Generation Mode Data Field to Reverse Link, Option 201
+    Real-Time cdma2000.</b>
+    <ul>
+      <li>Requires minimum hardware of Option 201 on E443xB ESG signal
+        generators.
+    </ul>
+</ul>
+</font>
+<p><b><font face="Arial" size="2">Back to<a href="#top"> top of page</a></font></b></p>
+<hr color="#0000ff">
+<h2 align="center"><a name="Enhancement_Requirements">Enhancement Requirements
+for Option 300</a></h2>
+<table border="1" cellPadding="7" cellSpacing="1" width="727" height="208">
+  <tbody>
+    <tr>
+      <td vAlign="top" width="651" colspan="4" height="63"><font face="Arial" size="2"><i><b>EDGE
+        BERT Measurement Enhancement</b></i></font><font SIZE="2">
+        <ul>
+          <li><font face="Arial">On your E443xB ESG, press <strong>Utility &gt;
+            Instrument Info &gt; Installed Board Info</strong> and determine,
+            from the installed board information and the table provided, if the
+            E443xB ESG has the boards required for a firmware B.03.86 file
+            upgrade for <i>EDGE BERT Measurement Enhancements. If not, order the
+            following kit:&nbsp; E4400-60246.</i></font></li>
+        </ul>
+        </font></td>
+    </tr>
+    <tr>
+      <td vAlign="top" width="133" height="19">
+        <p align="left"><font face="Arial"><strong>Name</strong></font></p>
+      </td>
+      <td vAlign="top" width="67" height="19">
+        <p align="left"><font face="Arial"><strong>Option</strong></font></p>
+      </td>
+      <td vAlign="top" width="139" height="19">
+        <p align="left"><font face="Arial"><b>Part Number</b></font></p>
+      </td>
+      <td vAlign="top" width="312" height="19"><font face="Arial"><b>Description</b></font></td>
+    </tr>
+    <tr>
+      <td vAlign="top" width="133" height="36">
+        <p align="left"><font face="Arial">BERT BOARD II</font></p>
+      </td>
+      <td vAlign="top" width="67" height="36">
+        <p align="center"><font face="Arial">*BER</font></p>
+      </td>
+      <td vAlign="top" width="139" height="36">
+        <p align="center"><font face="Arial">E4400-60507</font></p>
+      </td>
+      <td vAlign="top" width="312" height="36"><font face="Arial">Baseband BERT
+        enhanced to work with Option 300 EDGE/EGPRS enhancements</font></td>
+    </tr>
+    <tr>
+      <td vAlign="top" width="133" height="18">
+        <p align="center"><font face="Arial">DEMOD BOARD II</font></p>
+      </td>
+      <td vAlign="top" width="67" height="18">
+        <p align="center"><font face="Arial">300</font></td>
+      <td vAlign="top" width="139" height="18">
+        <p align="center"><font face="Arial">E4400-60241</font></p>
+      </td>
+      <td vAlign="top" width="312" height="18"><font face="Arial">GSM/EDGE
+        Basestation Receiver Test</font></td>
+    </tr>
+  </tbody>
+</table>
+</font>
+<p><font face="Arial" size="2">*NOTE:&nbsp; The name Option BER replaces the
+previous name Option UN7. This occurs when an Option 300 hardware upgrade is
+done (above table) and FW Revision B.03.86 is loaded on the E443xB ESG.</font> <font face="Arial" size="2">Option
+BER is designed specifically to be used with EDGE BERT. Option BER has the same
+functionality as Option UN7, plus EDGE capabilities with Option 300. Option UN7
+is for Baseband BERT only.&nbsp;&nbsp;</font></p>
+<font SIZE="2">
+<h5>&nbsp;</h5>
+<h5><font face="Arial">NOTE: If your E44xxB ESG does not have the right boards
+installed, unselect the respective firmware component on the PSG/ESG Upgrade
+Assistant, Download Status window.</font></h5>
+<p><b><font face="Arial" size="2">Back to<a href="#top"> top of page</a></font></b></p>
+<hr color="#0000ff">
+<!-- None in B.03.86 
+<H2 align=center>
+  <font face="Arial">
+    <a name="Bug Fixes">Improvements and Defects Fixed</a>
+  </font>
+</H2>
+
+<font face="Arial">
+  <ul>
+    <li><b>Type of fix...</b>
+      <ul>
+        <li><font face="Arial" size="2">What does the fix do different...</li>
+      </ul>
+    </li>
+  </ul>
+</font>
+
+<P>
+  <b>
+    <font face="Arial" size="2">Back to <a href="#top">top of page</a>
+    </font>
+  </b>
+</P>
+
+<HR color=#0000ff>
+-->
+<h2 align="center"><a name="Hardware"><font face="Arial">Hardware Compatibility</font></a></h2>
+<p><font face="Arial">This code <strong>should</strong> be used in any box with
+the following hardware options:</font></p>
+<ul>
+  <li><font face="Arial">All standard E44xxB ESG and ESG-P (analog and digital
+    with standard options).</font></li>
+</ul>
+<table border="1" width="650">
+  <tbody>
+    <tr>
+      <td width="20%">
+        <p align="center">Frequency Range</p>
+      </td>
+      <td width="20%">
+        <p align="center">E44xxB ESG-A Series</p>
+      </td>
+      <td width="20%">
+        <p align="center">E44xxB ESG-AP Series<br>
+        (high spectral purity)</p>
+      </td>
+      <td width="20%">
+        <p align="center">E44xxB ESG-D Series</p>
+      </td>
+      <td width="20%">
+        <p align="center">E44xxB ESG-DP Series<br>
+        (high spectral purity)</p>
+      </td>
+    </tr>
+    <tr>
+      <td width="20%">
+        <p align="center">250 kHz – 1 GHz</p>
+      </td>
+      <td width="20%">
+        <p align="center">E4400B</p>
+      </td>
+      <td width="20%">
+        <p align="center">E4423B</p>
+      </td>
+      <td width="20%">
+        <p align="center">E4430B</p>
+      </td>
+      <td width="20%">
+        <p align="center">E4434B</p>
+      </td>
+    </tr>
+    <tr>
+      <td width="20%">
+        <p align="center">250 kHz – 2 GHz</p>
+      </td>
+      <td width="20%">
+        <p align="center">E4420B</p>
+      </td>
+      <td width="20%">
+        <p align="center">E4424B</p>
+      </td>
+      <td width="20%">
+        <p align="center">E4431B</p>
+      </td>
+      <td width="20%">
+        <p align="center">E4435B</p>
+      </td>
+    </tr>
+    <tr>
+      <td width="20%">
+        <p align="center">250 kHz – 3 GHz</p>
+      </td>
+      <td width="20%">
+        <p align="center">E4421B</p>
+      </td>
+      <td width="20%">
+        <p align="center">E4425B</p>
+      </td>
+      <td width="20%">
+        <p align="center">E4432B</p>
+      </td>
+      <td width="20%">
+        <p align="center">E4436B</p>
+      </td>
+    </tr>
+    <tr>
+      <td width="20%">
+        <p align="center">250 kHz – 4 GHz</p>
+      </td>
+      <td width="20%">
+        <p align="center">E4422B</p>
+      </td>
+      <td width="20%">
+        <p align="center">E4426B</p>
+      </td>
+      <td width="20%">
+        <p align="center">E4433B</p>
+      </td>
+      <td width="20%">
+        <p align="center">E4437B</p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<ul>
+  <li><font face="Arial">H97 WCDMA special option</font>
+  <li><font face="Arial">H61 Triggers special and H60 IDEN special options</font>
+  <li><font face="Arial">H99 when it is shipped with Options UND, UN5, or H97 in
+    E44xxB ESG-A and ESG-D</font>
+  <li><font face="Arial">Any E44xxB ESG with Option 300</font></li>
+</ul>
+<p><font face="Arial">This code revision <strong>should not</strong> be used
+with:</font></p>
+<ul>
+  <li><font face="Arial">H98 WCDMA special option</font>
+  <li><font face="Arial">H03 Single Channel CDMA option</font></li>
+</ul>
+<p><font face="Arial">On your E44xxB ESG, press <strong>Utility &gt; Instrument
+Info &gt; Installed Board Info</strong> and determine, from the Installed Board
+Information and the table provided, if the E44xxB ESG has the boards required
+for a DSP file upgrade.&nbsp;</font></p>
+<ul>
+  <li><font face="Arial">Option 300 Enhancements</font>
+    <ul>
+      <li><font face="Arial">required boards are listed under <a href="#Enhancement_Requirements">Enhancement
+        Requirements for Option 300</a></font></li>
+    </ul>
+  </li>
+  <li><font face="Arial">GSM and Option 202</font>
+    <ul>
+      <li><font face="Arial">required board is UN8</font></li>
+    </ul>
+  </li>
+  <li><font face="Arial">Bluetooth</font>
+    <ul>
+      <li><font face="Arial">required board is UND</font></li>
+    </ul>
+  </li>
+</ul>
+<table border="1" cellPadding="7" cellSpacing="1" width="553">
+  <tbody>
+    <tr>
+      <td vAlign="top" width="23%">
+        <p align="center"><font face="Arial"><strong>Upgrade Component</strong></font></p>
+      </td>
+      <td vAlign="top" width="13%">
+        <p align="center"><font face="Arial"><strong>Option</strong></font></p>
+      </td>
+      <td vAlign="top" width="35%">
+        <p align="center"><font face="Arial"><strong>Board Description</strong></font></p>
+      </td>
+      <td vAlign="top" width="24%">
+        <p align="center"><font face="Arial"><strong>Board Numbe</strong>r</font></p>
+      </td>
+    </tr>
+    <tr>
+      <td vAlign="top" width="23%">
+        <p align="center"><font face="Arial">ARB DSP</font></p>
+      </td>
+      <td vAlign="top" width="13%">
+        <p align="center"><font face="Arial">UND</font></p>
+        <p align="center"><font face="Arial">UND</font></p>
+      </td>
+      <td vAlign="top" width="35%">
+        <p align="center"><font face="Arial">Dual Arb</font></p>
+        <p align="center"><font face="Arial">Dual Arb</font></p>
+      </td>
+      <td vAlign="top" width="24%">
+        <p align="center"><font face="Arial">E4400-60187</font></p>
+        <p align="center"><font face="Arial">E4400-60069</font></p>
+      </td>
+    </tr>
+    <tr>
+      <td vAlign="top" width="23%">
+        <p align="center"><font face="Arial">DG3 DSP</font></p>
+      </td>
+      <td vAlign="top" width="13%">
+        <p align="center"><font face="Arial">UN8<br>
+        </font></p>
+        <p align="center"><font face="Arial">UN9</font></p>
+      </td>
+      <td vAlign="top" width="35%">
+        <p align="center"><font face="Arial">Baseband Fuzzy and Flex DG (1 Mbyte)</font></p>
+        <p align="center"><font face="Arial">Baseband Fuzzy and Flex DG (8
+        Mbytes)</font></p>
+      </td>
+      <td vAlign="top" width="24%">
+        <p align="center"><font face="Arial">E4400-60070 E4400-60154</font></p>
+        <p align="center"><font face="Arial">E4400-60070 E4400-60195</font></p>
+      </td>
+    </tr>
+    <tr>
+      <td vAlign="top" width="23%">
+        <p align="center"><font face="Arial">BERT DSP</font></p>
+      </td>
+      <td vAlign="top" width="13%">
+        <p align="center"><font face="Arial">UN7</font></p>
+      </td>
+      <td vAlign="top" width="35%">
+        <p align="center"><font face="Arial">BERT Board</font></p>
+      </td>
+      <td vAlign="top" width="24%">
+        <p align="center"><font face="Arial">E4400-60072</font></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<h5><font face="Arial">NOTE: If your E44xxB ESG does not have the right boards
+installed, unselect the respective Upgrade Component on the PSG/ESG Upgrade
+Assistant, Download Status window.</font></h5>
+<p><font SIZE="2"><b><font face="Arial" size="2">Back to<a href="#top"> top of
+page</a></font></b></font></p>
+<hr color="#0000ff">
+<!-- **************************************** -->
+<h2 align="center"><a name="Info"><font face="Arial">Related Information</font></a></h2>
+<ol>
+  <li><font face="Arial">Visit the following web site for updates on the </font><a href="http://www.agilent.com/find/upgradeassistant"><font face="Arial">PSG/ESG
+    Upgrade Assistant</font></a><font face="Arial">.</font>
+  <li><font face="Arial">We appreciate your comments on this application. In
+    particular, we are receptive to ideas for future enhancements and ways to
+    improve methods of working. Please forward your comments to your</font><a href="mailto:sources_pgu@am.exch.agilent.com"><font face="Arial">
+    Customer Support Representative.</font></a></li>
+</ol>
+<p><font SIZE="2"><b><font face="Arial" size="2">Back to<a href="#top"> top of
+page</a></font></b></font></p>
+<hr color="#0000ff">
+<!-- **************************************** -->
+<h4 align="center"><font face="Arial">© Copyright 2002 Agilent Technologies,
+Inc. All rights reserved.<br>
+Other product and company names herein may be the trademarks of their respective
+owners.</font></h4>
+</font>
+
+</body>
+
+</html>

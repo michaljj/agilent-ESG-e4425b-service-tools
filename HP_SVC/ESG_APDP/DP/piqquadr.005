@@ -1,0 +1,21 @@
+=============================================================================
+
+       TEST 1:   RF CUSTOM IQ MOD QUALITY            [ TEST46 ]          
+
+       MEAS$;FMT$;FILT$;ALPHA;RATE;FREQ;VERNIER$;ALC$;DEV              
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+    1.  HOOKUP;0;0;0;0;0;0;0;0            **    **    **       **   **   ALL
+    2.  MEAS;QPSK;R;.25;4;1000;H;Y;0      **    **    **       ALL  NO   2048TO
+    3.  EVRM;QPSK;R;.25;4;1000;H;Y;0      **    1.2    %       ALL  NO   2048TO
+    4.  MEAS;P4DQ;R;.25;4;1000;H;Y;0      **    **    **       ALL  NO   2048TO
+    5.  EVRM;P4DQ;R;.25;4;1000;H;Y;0      **    1.2    %       ALL  NO   2048TO
+    6.  MEAS;FSK2;G;.5;1;1000;H;Y;.5      **    **    **       ALL  NO   2048TO
+    7.  FSRM;FSK2;G;.5;1;1000;H;Y;.5      **    0.8    %       ALL  NO   2048TO
+    8.  MEAS;MSK;G;.5;1;1000;H;Y;0        **    **    **       ALL  NO   2048TO
+    9.  PERM;MSK;G;.5;1;1000;H;Y;0        **    0.4    Deg     ALL  NO   2048TO
+   10.  MEAS;Q16;R;.25;4;1000;H;Y;0       **    **    **       ALL  NO   2048TO
+   11.  EVRM;Q16;R;.25;4;1000;H;Y;0       **    1.0    %       ALL  NO   2048TO
+   12.  STORE;0;0;0;0;0;0;0;0             **    **    **       **   **   ALL
+=============================================================================

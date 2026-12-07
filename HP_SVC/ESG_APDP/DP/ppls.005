@@ -1,0 +1,22 @@
+================================================================================
+
+       TEST 5:   Pulse ON/OFF Ratio            [ TEST20 ]          
+
+       MEASUREMENT$;MOD_TYPE$;VERNIER$;RF FREQ (MHZ)                   
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  PULSE_ON/OFF_HKUP;0;0;0            **     **   **      **   **    ALL
+   2.  ON/OFF RATIO;STD;HI;.25            80     **   dB      NON  NO    ALL   
+   3.  ON/OFF RATIO;STD;HI;10             80     **   dB      NON  NO    ALL   
+   4.  ON/OFF RATIO;STD;HI;251            80     **   dB      NON  NO    ALL   
+   5.  ON/OFF RATIO;STD;HI;500            80     **   dB      NON  NO    ALL   
+   6.  ON/OFF RATIO;STD;HI;1000           80     **   dB      NON  NO    ALL   
+   7.  ON/OFF RATIO;STD;LO;.25            80     **   dB      NON  NO    ALL   
+   8.  ON/OFF RATIO;STD;LO;10             80     **   dB      NON  NO    ALL   
+   9.  ON/OFF RATIO;STD;LO;251            80     **   dB      NON  NO    ALL   
+  10.  ON/OFF RATIO;STD;LO;500            80     **   dB      NON  NO    ALL   
+  11.  ON/OFF RATIO;STD;LO;1000           80     **   dB      NON  NO    ALL   
+  12.  STORE;0;0;0                        **    **    **      **   **    ALL   
+
+================================================================================

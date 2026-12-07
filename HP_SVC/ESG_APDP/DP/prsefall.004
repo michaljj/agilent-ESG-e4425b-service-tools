@@ -1,0 +1,53 @@
+================================================================================
+
+       TEST 3:   RISE/FALL/OVERSHOOT/RINGING         [ TEST20 ]          
+
+       ACTION;MOD;ALC;VERNIER;FREQ(MHz);PERIOD(ms);WIDTH(us)             
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  HOOKUP;0;0;0;0;0;0                **    **    **      **   **   **
+   2.  RISE;PERF;ON;HI;100;.0001;.05     .01   10.0  NSEC    NON  NO   2TO
+   3.  FALL;PERF;ON;HI;100;.0001;.05     .01   10.0  NSEC    NON  NO   2TO
+   4.  RISE;PERF;ON;HI;251;.0001;.05     .01   10.0  NSEC    NON  NO   2TO
+   5.  FALL;PERF;ON;HI;251;.0001;.05     .01   10.0  NSEC    NON  NO   2TO
+   6.  RISE;PERF;ON;HI;600;.0001;.05     .01   10.0  NSEC    NON  NO   2TO
+   7.  FALL;PERF;ON;HI;600;.0001;.05     .01   10.0  NSEC    NON  NO   2TO
+   8.  RISE;PERF;ON;HI;1000;.0001;.05    .01   10.0  NSEC    NON  NO   2TO
+   9.  FALL;PERF;ON;HI;1000;.0001;.05    .01   10.0  NSEC    NON  NO   2TO
+  10.  RISE;PERF;ON;HI;1700;.0001;.05    .01   10.0  NSEC    NON  NO   2TO
+  11.  FALL;PERF;ON;HI;1700;.0001;.05    .01   10.0  NSEC    NON  NO   2TO
+  12.  RISE;PERF;ON;HI;2000;.0001;.05    .01   10.0  NSEC    NON  NO   2TO
+  13.  FALL;PERF;ON;HI;2000;.0001;.05    .01   10.0  NSEC    NON  NO   2TO
+  14.  RISE;PERF;ON;HI;2600;.0001;.05    .01   10.0  NSEC    NON  NO   2TO
+  15.  FALL;PERF;ON;HI;2600;.0001;.05    .01   10.0  NSEC    NON  NO   2TO
+  16.  RISE;PERF;ON;HI;3000;.0001;.05    .01   10.0  NSEC    NON  NO   2TO
+  17.  FALL;PERF;ON;HI;3000;.0001;.05    .01   10.0  NSEC    NON  NO   2TO
+  18.  RISE;PERF;ON;HI;3800;.0001;.05    .01   10.0  NSEC    NON  NO   2TO
+  19.  FALL;PERF;ON;HI;3800;.0001;.05    .01   10.0  NSEC    NON  NO   2TO
+  20.  RISE;PERF;ON;HI;4000;.0001;.05    .01   10.0  NSEC    NON  NO   2TO
+  21.  FALL;PERF;ON;HI;4000;.0001;.05    .01   10.0  NSEC    NON  NO   2TO
+  22.  ERROR CHECK;0;0;0;0;0;0           **     1.0   P/F    NON  NO   2TO
+  23.  RISE;PERF;ON;LO;100;.0001;.05     .01   10.0  NSEC    NON  NO   2TO
+  24.  FALL;PERF;ON;LO;100;.0001;.05     .01   10.0  NSEC    NON  NO   2TO
+  25.  RISE;PERF;ON;LO;251;.0001;.05     .01   10.0  NSEC    NON  NO   2TO
+  26.  FALL;PERF;ON;LO;251;.0001;.05     .01   10.0  NSEC    NON  NO   2TO
+  27.  RISE;PERF;ON;LO;600;.0001;.05     .01   10.0  NSEC    NON  NO   2TO
+  28.  FALL;PERF;ON;LO;600;.0001;.05     .01   10.0  NSEC    NON  NO   2TO
+  29.  RISE;PERF;ON;LO;1000;.0001;.05    .01   10.0  NSEC    NON  NO   2TO
+  30.  FALL;PERF;ON;LO;1000;.0001;.05    .01   10.0  NSEC    NON  NO   2TO
+  31.  RISE;PERF;ON;LO;1700;.0001;.05    .01   10.0  NSEC    NON  NO   2TO
+  32.  FALL;PERF;ON;LO;1700;.0001;.05    .01   10.0  NSEC    NON  NO   2TO
+  33.  RISE;PERF;ON;LO;2000;.0001;.05    .01   10.0  NSEC    NON  NO   2TO
+  34.  FALL;PERF;ON;LO;2000;.0001;.05    .01   10.0  NSEC    NON  NO   2TO
+  35.  RISE;PERF;ON;LO;2600;.0001;.05    .01   10.0  NSEC    NON  NO   2TO
+  36.  FALL;PERF;ON;LO;2600;.0001;.05    .01   10.0  NSEC    NON  NO   2TO
+  37.  RISE;PERF;ON;LO;3000;.0001;.05    .01   10.0  NSEC    NON  NO   2TO
+  38.  FALL;PERF;ON;LO;3000;.0001;.05    .01   10.0  NSEC    NON  NO   2TO
+  39.  RISE;PERF;ON;LO;3800;.0001;.05    .01   10.0  NSEC    NON  NO   2TO
+  40.  FALL;PERF;ON;LO;3800;.0001;.05    .01   10.0  NSEC    NON  NO   2TO
+  41.  RISE;PERF;ON;LO;4000;.0001;.05    .01   10.0  NSEC    NON  NO   2TO
+  42.  FALL;PERF;ON;LO;4000;.0001;.05    .01   10.0  NSEC    NON  NO   2TO
+  43.  ERROR CHECK;0;0;0;0;0;0           **     1.0   P/F    NON  NO   2TO
+  44.  STORE;0;0;0;0;0;0                **    **    **      **   **   **
+=====================================================================================

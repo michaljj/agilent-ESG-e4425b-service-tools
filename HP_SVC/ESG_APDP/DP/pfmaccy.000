@@ -1,0 +1,23 @@
+================================================================================
+
+       TEST 6:   INTERNAL FM ACC.                    [ TEST03 ]          
+
+       TEST$;FREQ(mhz);DEV(KHZ);RATE(KHZ);PATH$;SOURCE$                
+
+DPT #          DATAPOINT NAME             LL      UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  -----   ----- ------  ---  ---  -------
+   1.  FM_ACC_HKUP;0;0;0;0;0             **      **       **     **   **   ALL
+   2.  ACC;500.001;100;1;FM1;INT_MOD     96.48   103.52   kHz    ALL  NO   ALL  
+   3.  ACC;600;100;1;FM1;INT_MOD         96.48   103.52   kHz    ALL  NO   ALL  
+   4.  ACC;700;100;1;FM1;INT_MOD         96.48   103.52   kHz    ALL  NO   ALL  
+   5.  ACC;800;100;1;FM1;INT_MOD         96.48   103.52   kHz    ALL  NO   ALL  
+   6.  ACC;900;100;1;FM1;INT_MOD         96.48   103.52   kHz    ALL  NO   ALL  
+   7.  ACC;1000;100;1;FM1;INT_MOD        96.48   103.52   kHz    ALL  NO   ALL  
+   8.  ACC;500.001;100;1;FM2;INT_MOD     96.48   103.52   kHz    ALL  NO   ALL  
+   9.  ACC;600;100;1;FM2;INT_MOD         96.48   103.52   kHz    ALL  NO   ALL  
+  10.  ACC;700;100;1;FM2;INT_MOD         96.48   103.52   kHz    ALL  NO   ALL  
+  11.  ACC;800;100;1;FM2;INT_MOD         96.48   103.52   kHz    ALL  NO   ALL  
+  12.  ACC;900;100;1;FM2;INT_MOD         96.48   103.52   kHz    ALL  NO   ALL  
+  13.  ACC;1000;100;1;FM2;INT_MOD        96.48   103.52   kHz    ALL  NO   ALL  
+  14.  STORE;0;0;0;0;0                   **        **     **     **   **   ALL
+================================================================================

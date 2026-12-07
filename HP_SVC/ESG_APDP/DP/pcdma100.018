@@ -1,0 +1,35 @@
+================================================================================
+
+       TEST 13:  W-CDMA ACP (opt 100)                [ TEST34 ]          
+
+       MEASUREMENT$;VERNIER$;FREQ(MHZ);NUM_CHANS;DESIRED_OFFSETS       
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  CDMA_HKUP;0;0;0;0                 **    **    **      NON  NO   ALL
+   2.  MEAS;HI;1800;1;3                  **    **    **      NON  NO   256TO
+   3.  ACPR1L;HI;1800;1;3                **   -61    dB      NON  NO   256TO
+   4.  ACPR1U;HI;1800;1;3                **   -61    dB      NON  NO   256TO
+   5.  MEAS;LO;1800;1;3                  **    **    **      NON  NO   256TO
+   6.  ACPR1L;LO;1800;1;3                **   -61    dB      NON  NO   256TO
+   7.  ACPR1U;LO;1800;1;3                **   -61    dB      NON  NO   256TO
+   8.  MEAS;HI;2200;1;3                  **    **    **      NON  NO   256TO
+   9.  ACPR1L;HI;2200;1;3                **   -61    dB      NON  NO   256TO
+  10.  ACPR1U;HI;2200;1;3                **   -61    dB      NON  NO   256TO
+  11.  MEAS;LO;2200;1;3                  **    **    **      NON  NO   256TO
+  12.  ACPR1L;LO;2200;1;3                **   -61    dB      NON  NO   256TO
+  13.  ACPR1U;LO;2200;1;3                **   -61    dB      NON  NO   256TO
+  14.  MEAS;HI;1800;50;3                 **    **    **      NON  NO   256TO
+  15.  ACPR1L;HI;1800;50;3               **   -59    dB      NON  NO   256TO
+  16.  ACPR1U;HI;1800;50;3               **   -59    dB      NON  NO   256TO
+  17.  MEAS;LO;1800;50;3                 **    **    **      NON  NO   256TO
+  18.  ACPR1L;LO;1800;50;3               **   -59    dB      NON  NO   256TO
+  19.  ACPR1U;LO;1800;50;3               **   -59    dB      NON  NO   256TO
+  20.  MEAS;HI;2200;50;3                 **    **    **      NON  NO   256TO
+  21.  ACPR1L;HI;2200;50;3               **   -59    dB      NON  NO   256TO
+  22.  ACPR1U;HI;2200;50;3               **   -59    dB      NON  NO   256TO
+  23.  MEAS;LO;2200;50;3                 **    **    **      NON  NO   256TO
+  24.  ACPR1L;LO;2200;50;3               **   -59    dB      NON  NO   256TO
+  25.  ACPR1U;LO;2200;50;3               **   -59    dB      NON  NO   256TO
+  26.  STORE;0;0;0;0                     **    **    **      NON  NO   ALL
+==============================================================================

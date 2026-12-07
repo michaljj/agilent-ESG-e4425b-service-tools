@@ -1,0 +1,49 @@
+================================================================================
+
+       TEST 11:  FM FLATNESS                         [ TEST07 ]          
+
+       TEST_TYPE$;COUP$;FREQ(MHz);SOUR$;PATH$;DEV;RATE                 
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  FM_BW_HKUP;0;0;0;0;0;0             **    **   **      ALL  NO   ALL
+   2.  FLAT;NA;500.001;INT1;FM2;100;10   -1.0   1.0  dB      ALL  NO   ALL    
+   3.  FLAT;NA;500.001;INT1;FM2;100;20   -1.0   1.0  dB      ALL  NO   ALL    
+   4.  FLAT;NA;500.001;INT1;FM2;100;30   -1.0   1.0  dB      ALL  NO   ALL    
+   5.  FLAT;NA;500.001;INT1;FM2;100;40   -1.0   1.0  dB      ALL  NO   ALL    
+   6.  FLAT;NA;500.001;INT1;FM2;100;50   -1.0   1.0  dB      ALL  NO   ALL    
+   7.  FLAT;NA;1000;INT1;FM2;100;10      -1.0   1.0  dB      ALL  NO   ALL    
+   8.  FLAT;NA;1000;INT1;FM2;100;20      -1.0   1.0  dB      ALL  NO   ALL    
+   9.  FLAT;NA;1000;INT1;FM2;100;30      -1.0   1.0  dB      ALL  NO   ALL    
+  10.  FLAT;NA;1000;INT1;FM2;100;40      -1.0   1.0  dB      ALL  NO   ALL    
+  11.  FLAT;NA;1000;INT1;FM2;100;50      -1.0   1.0  dB      ALL  NO   ALL    
+  12.  FLAT;AC;500.001;EXT1;FM1;100;.08  -1.0   1.0  dB      ALL  NO   ALL    
+  13.  FLAT;AC;500.001;EXT1;FM1;100;.1   -1.0   1.0  dB      ALL  NO   ALL    
+  14.  FLAT;AC;500.001;EXT1;FM1;100;.5   -1.0   1.0  dB      ALL  NO   ALL    
+  15.  FLAT;AC;500.001;EXT1;FM1;100;1    -1.0   1.0  dB      ALL  NO   ALL    
+  16.  FLAT;AC;500.001;EXT1;FM1;100;2    -1.0   1.0  dB      ALL  NO   ALL    
+  17.  FLAT;AC;500.001;EXT1;FM1;100;5    -1.0   1.0  dB      ALL  NO   ALL    
+  18.  FLAT;AC;500.001;EXT1;FM1;100;10   -1.0   1.0  dB      ALL  NO   ALL    
+  19.  FLAT;AC;500.001;EXT1;FM1;100;50   -1.0   1.0  dB      ALL  NO   ALL    
+  20.  FLAT;AC;500.001;EXT1;FM1;100;100  -1.0   1.0  dB      ALL  NO   ALL    
+  21.  FLAT;DC;750;EXT1;FM2;100;.02      -1.0   1.0  dB      ALL  NO   ALL    
+  22.  FLAT;DC;750;EXT1;FM2;100;.1       -1.0   1.0  dB      ALL  NO   ALL    
+  23.  FLAT;DC;750;EXT1;FM2;100;.5       -1.0   1.0  dB      ALL  NO   ALL    
+  24.  FLAT;DC;750;EXT1;FM2;100;1        -1.0   1.0  dB      ALL  NO   ALL    
+  25.  FLAT;DC;750;EXT1;FM2;100;2        -1.0   1.0  dB      ALL  NO   ALL    
+  26.  FLAT;DC;750;EXT1;FM2;100;5        -1.0   1.0  dB      ALL  NO   ALL    
+  27.  FLAT;DC;750;EXT1;FM2;100;10       -1.0   1.0  dB      ALL  NO   ALL    
+  28.  FLAT;DC;750;EXT1;FM2;100;50       -1.0   1.0  dB      ALL  NO   ALL    
+  29.  FLAT;DC;750;EXT1;FM2;100;100      -1.0   1.0  dB      ALL  NO   ALL    
+  30.  FLAT;AC;1000;EXT1;FM1;100;.08     -1.0   1.0  dB      ALL  NO   ALL    
+  31.  FLAT;AC;1000;EXT1;FM1;100;.1      -1.0   1.0  dB      ALL  NO   ALL    
+  32.  FLAT;AC;1000;EXT1;FM1;100;.5      -1.0   1.0  dB      ALL  NO   ALL    
+  33.  FLAT;AC;1000;EXT1;FM1;100;1       -1.0   1.0  dB      ALL  NO   ALL    
+  34.  FLAT;AC;1000;EXT1;FM1;100;2       -1.0   1.0  dB      ALL  NO   ALL    
+  35.  FLAT;AC;1000;EXT1;FM1;100;5       -1.0   1.0  dB      ALL  NO   ALL    
+  36.  FLAT;AC;1000;EXT1;FM1;100;10      -1.0   1.0  dB      ALL  NO   ALL    
+  37.  FLAT;AC;1000;EXT1;FM1;100;50      -1.0   1.0  dB      ALL  NO   ALL    
+  38.  FLAT;AC;1000;EXT1;FM1;100;100     -1.0   1.0  dB      ALL  NO   ALL    
+  39.  STORE;0;0;0;0;0;0                 **    **    **      ALL  NO   ALL
+
+================================================================================

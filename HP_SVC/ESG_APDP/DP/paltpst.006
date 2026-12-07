@@ -1,0 +1,76 @@
+============================================================================
+
+       TEST 7:   Alternate Power Settling Time       [ TEST22 ]          
+
+       MEAS$;VERN_MAIN$;VERN_ALT$;EDGE$;FREQ;ATTN_MAIN;ATTN_ALT;TOL    
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  ALTPWR_HKUP;0;0;0;0;0;0;0         **     **   **      NON  NO   8TO
+   2.  MEAS;HI;LO;NO_EDGE;10;0;0;0       **     **   **      NON  NO   8TO
+   3.  RSLT;HI;LO;RISE;10;0;115;.5       **    30    usec    NON  NO   8TO
+   4.  RSLT;HI;LO;FALL;10;0;115;.5       **    30    usec    NON  NO   8TO
+   5.  RSLT;LO;HI;FALL;10;0;115;.5       **    30    usec    NON  NO   8TO
+   6.  RSLT;HI;LO;RISE;10;0;120;.5       **    30    usec    NON  NO   8TO
+   7.  RSLT;HI;LO;FALL;10;0;120;.5       **    30    usec    NON  NO   8TO
+   8.  RSLT;LO;HI;FALL;10;0;120;.5       **    30    usec    NON  NO   8TO
+   9.  RSLT;HI;LO;RISE;10;0;125;.5       **    30    usec    NON  NO   8TO
+  10.  RSLT;HI;LO;FALL;10;0;125;.5       **    30    usec    NON  NO   8TO
+  11.  RSLT;LO;HI;FALL;10;0;125;.5       **    30    usec    NON  NO   8TO
+  12.  RSLT;HI;LO;RISE;10;0;130;.5       **    30    usec    NON  NO   8TO
+  13.  RSLT;HI;LO;FALL;10;0;130;.5       **    30    usec    NON  NO   8TO
+  14.  RSLT;LO;HI;FALL;10;0;130;.5       **    30    usec    NON  NO   8TO
+  15.  MEAS;HI;LO;NO_EDGE;250;0;0;0      **    **    **      NON  NO   8TO
+  16.  RSLT;HI;LO;RISE;250;0;115;.5      **    30    usec    NON  NO   8TO
+  17.  RSLT;HI;LO;FALL;250;0;115;.5      **    30    usec    NON  NO   8TO
+  18.  RSLT;LO;HI;FALL;250;0;115;.5      **    30    usec    NON  NO   8TO
+  19.  RSLT;HI;LO;RISE;250;0;120;.5      **    30    usec    NON  NO   8TO
+  20.  RSLT;HI;LO;FALL;250;0;120;.5      **    30    usec    NON  NO   8TO
+  21.  RSLT;LO;HI;FALL;250;0;120;.5      **    30    usec    NON  NO   8TO
+  22.  RSLT;HI;LO;RISE;250;0;125;.5      **    30    usec    NON  NO   8TO
+  23.  RSLT;HI;LO;FALL;250;0;125;.5      **    30    usec    NON  NO   8TO
+  24.  RSLT;LO;HI;FALL;250;0;125;.5      **    30    usec    NON  NO   8TO
+  25.  RSLT;HI;LO;RISE;250;0;130;.5      **    30    usec    NON  NO   8TO
+  26.  RSLT;HI;LO;FALL;250;0;130;.5      **    30    usec    NON  NO   8TO
+  27.  RSLT;LO;HI;FALL;250;0;130;.5      **    30    usec    NON  NO   8TO
+  28.  MEAS;HI;LO;NO_EDGE;500;0;0;0      **    **    **      NON  NO   8TO
+  29.  RSLT;HI;LO;RISE;500;0;115;.5      **    30    usec    NON  NO   8TO
+  30.  RSLT;HI;LO;FALL;500;0;115;.5      **    30    usec    NON  NO   8TO
+  31.  RSLT;LO;HI;FALL;500;0;115;.5      **    30    usec    NON  NO   8TO
+  32.  RSLT;HI;LO;RISE;500;0;120;.5      **    30    usec    NON  NO   8TO
+  33.  RSLT;HI;LO;FALL;500;0;120;.5      **    30    usec    NON  NO   8TO
+  34.  RSLT;LO;HI;FALL;500;0;120;.5      **    30    usec    NON  NO   8TO
+  35.  RSLT;HI;LO;RISE;500;0;125;.5      **    30    usec    NON  NO   8TO
+  36.  RSLT;HI;LO;FALL;500;0;125;.5      **    30    usec    NON  NO   8TO
+  37.  RSLT;LO;HI;FALL;500;0;125;.5      **    30    usec    NON  NO   8TO
+  38.  RSLT;HI;LO;RISE;500;0;130;.5      **    30    usec    NON  NO   8TO
+  39.  RSLT;HI;LO;FALL;500;0;130;.5      **    30    usec    NON  NO   8TO
+  40.  RSLT;LO;HI;FALL;500;0;130;.5      **    30    usec    NON  NO   8TO
+  41.  MEAS;HI;LO;NO_EDGE;1000;0;0;0     **    **    **      NON  NO   8TO
+  42.  RSLT;HI;LO;RISE;1000;0;115;.5     **    30    usec    NON  NO   8TO
+  43.  RSLT;HI;LO;FALL;1000;0;115;.5     **    30    usec    NON  NO   8TO
+  44.  RSLT;LO;HI;FALL;1000;0;115;.5     **    30    usec    NON  NO   8TO
+  45.  RSLT;HI;LO;RISE;1000;0;120;.5     **    30    usec    NON  NO   8TO
+  46.  RSLT;HI;LO;FALL;1000;0;120;.5     **    30    usec    NON  NO   8TO
+  47.  RSLT;LO;HI;FALL;1000;0;120;.5     **    30    usec    NON  NO   8TO
+  48.  RSLT;HI;LO;RISE;1000;0;125;.5     **    30    usec    NON  NO   8TO
+  49.  RSLT;HI;LO;FALL;1000;0;125;.5     **    30    usec    NON  NO   8TO
+  50.  RSLT;LO;HI;FALL;1000;0;125;.5     **    30    usec    NON  NO   8TO
+  51.  RSLT;HI;LO;RISE;1000;0;130;.5     **    30    usec    NON  NO   8TO
+  52.  RSLT;HI;LO;FALL;1000;0;130;.5     **    30    usec    NON  NO   8TO
+  53.  RSLT;LO;HI;FALL;1000;0;130;.5     **    30    usec    NON  NO   8TO
+  54.  MEAS;HI;LO;NO_EDGE;2000;0;0;0     **    **    **      NON  NO   8TO
+  55.  RSLT;HI;LO;RISE;2000;0;115;.5     **    30    usec    NON  NO   8TO
+  56.  RSLT;HI;LO;FALL;2000;0;115;.5     **    30    usec    NON  NO   8TO
+  57.  RSLT;LO;HI;FALL;2000;0;115;.5     **    30    usec    NON  NO   8TO
+  58.  RSLT;HI;LO;RISE;2000;0;120;.5     **    30    usec    NON  NO   8TO
+  59.  RSLT;HI;LO;FALL;2000;0;120;.5     **    30    usec    NON  NO   8TO
+  60.  RSLT;LO;HI;FALL;2000;0;120;.5     **    30    usec    NON  NO   8TO
+  61.  RSLT;HI;LO;RISE;2000;0;125;.5     **    30    usec    NON  NO   8TO
+  62.  RSLT;HI;LO;FALL;2000;0;125;.5     **    30    usec    NON  NO   8TO
+  63.  RSLT;LO;HI;FALL;2000;0;125;.5     **    30    usec    NON  NO   8TO
+  64.  RSLT;HI;LO;RISE;2000;0;130;.5     **    30    usec    NON  NO   8TO
+  65.  RSLT;HI;LO;FALL;2000;0;130;.5     **    30    usec    NON  NO   8TO
+  66.  RSLT;LO;HI;FALL;2000;0;130;.5     **    30    usec    NON  NO   8TO
+  67.  STORE;0;0;0;0;0;0;0               **     **   **      NON  NO   8TO
+============================================================================

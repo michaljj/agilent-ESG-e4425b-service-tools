@@ -1,0 +1,26 @@
+#The following table correlates model numbers with the file extension used for each datapack.
+#
+#MODELS						 DATAPACK EXT         COMMENTS	
+ESG_APDP,					        |	0	All "Midgen"series models
+E4423B,       						|	1	1 GHz, Analog  (ESG-1000A)
+E4424B,	       						|	2	2 GHz, Analog  (ESG-2000A)
+E4425B,	       						|	3	3 GHz, Analog  (ESG-3000A)
+E4426B,	       						|	4	4 GHz, Analog  (ESG-4000A)
+E4434B,	       						|	5	1 GHz, Digital (ESG-D1000A)
+E4435B,	       						|	6	2 GHz, Digital (ESG-D2000A)
+E4436B,	       						|	7	3 GHz, Digital (ESG-D3000A)
+E4437B,	       						|	8	4 GHz, Digital (ESG-D4000A)
+#Analog Only -------------------------------------------|-------------------------------------------------
+E4423B,E4424B,E4425B,E4426B,				|	9 	1, 2, 3, 4 GHz, Analog
+#Digital Only ------------------------------------------|------------------------------------------------
+E4434B,E4435B,E4436B,E4437B,				|	10 	1, 2, 3, 4 GHz, Digital
+E4435B,E4436B,E4437B,					|	11 	2, 3, 4    GHz, Digital
+#Analog and Digital  -----------------------------------|-------------------------------------------------
+E4423B,E4434B,						|	12 	1 	GHz, Analog & Digital
+E4424B,E4435B,						|	13 	2 	GHz, Analog & Digital
+E4425B,E4436B,						|	14 	3       GHz, Analog & Digital
+E4426B,E4437B,						|	15 	4       GHz, Analog & Digital
+E4423B,E4424B,E4434B,E4435B,				|	16 	1, 2    GHz, Analog & Digital
+E4424B,E4425B,E4426B,E4435B,E4436B,E4437B,		|	17 	2, 3, 4 GHz, Analog & Digital
+E4436B,E4437B,						|  18    |  3, 4 GHz Digital
+

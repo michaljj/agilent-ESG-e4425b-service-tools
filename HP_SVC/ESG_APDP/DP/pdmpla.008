@@ -1,0 +1,80 @@
+
+       TEST 4:   LEVEL ACC REL TO CW - ARB INPUT     [ TEST23 ]          
+
+       Meas_type$;Mod_format$;Alpha;Srt;#Smb;Vdc_fs(V);Fq(MHz);Vernier$
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+    1.  DM_LVACC_HKUP;0;0;0;0;0;0;0        **    **    **     **   **   ALL
+    2.  MEAS;qpsk;.35;10;8;.5;25.01;HI     **    **    **     NON  NO   ALL
+    3.  DELT;qpsk;.35;10;8;.5;25.01;HI     -0.15  0.15 dB     NON  NO   ALL
+    4.  MEAS;qpsk;.35;10;8;.5;100;HI       **    **    **     NON  NO   ALL
+    5.  DELT;qpsk;.35;10;8;.5;100;HI       -0.15  0.15 db     NON  NO   ALL
+    6.  MEAS;qpsk;.35;10;8;.5;200;HI       **    **    **     NON  NO   ALL
+    7.  DELT;qpsk;.35;10;8;.5;200;HI       -0.15  0.15 db     NON  NO   ALL
+    8.  MEAS;qpsk;.35;10;8;.5;251;HI       **    **    **     NON  NO   ALL
+    9.  DELT;qpsk;.35;10;8;.5;251;HI       -0.15  0.15 db     NON  NO   ALL
+   10.  MEAS;qpsk;.35;10;8;.5;400;HI       **    **    **     NON  NO   ALL
+   11.  DELT;qpsk;.35;10;8;.5;400;HI       -0.15  0.15 db     NON  NO   ALL
+   12.  MEAS;qpsk;.35;10;8;.5;600;HI       **    **    **     NON  NO   ALL
+   13.  DELT;qpsk;.35;10;8;.5;600;HI       -0.15  0.15 db     NON  NO   ALL
+   14.  MEAS;qpsk;.35;10;8;.5;800;HI       **    **    **     NON  NO   ALL
+   15.  DELT;qpsk;.35;10;8;.5;800;HI       -0.15  0.15 db     NON  NO   ALL
+   16.  MEAS;qpsk;.35;10;8;.5;1000;HI      **    **    **     NON  NO   ALL
+   17.  DELT;qpsk;.35;10;8;.5;1000;HI      -0.15  0.15 db     NON  NO   ALL
+   18.  MEAS;qpsk;.35;10;8;.5;1400;HI      **    **    **     NON  NO   ALL
+   19.  DELT;qpsk;.35;10;8;.5;1400;HI      -0.15  0.15 db     NON  NO   ALL
+   20.  MEAS;qpsk;.35;10;8;.5;1800;HI      **    **    **     NON  NO   ALL
+   21.  DELT;qpsk;.35;10;8;.5;1800;HI      -0.15  0.15 db     NON  NO   ALL
+   22.  MEAS;qpsk;.35;10;8;.5;2000;HI      **    **    **     NON  NO   ALL
+   23.  DELT;qpsk;.35;10;8;.5;2000;HI      -0.15  0.15 db     NON  NO   ALL
+   24.  MEAS;qpsk;.35;10;8;.5;2400;HI      **    **    **     NON  NO   ALL
+   25.  DELT;qpsk;.35;10;8;.5;2400;HI      -0.15  0.15 db     NON  NO   ALL
+   26.  MEAS;qpsk;.35;10;8;.5;3000;HI      **    **    **     NON  NO   ALL
+   27.  DELT;qpsk;.35;10;8;.5;3000;HI      -0.15  0.15 db     NON  NO   ALL
+   28.  MEAS;qpsk;.35;10;8;.5;3300;HI      **    **    **     NON  NO   ALL
+   29.  DELT;qpsk;.35;10;8;.5;3300;HI      -0.15  0.15 db     NON  NO   ALL
+   30.  MEAS;qpsk;.35;10;8;.5;3600;HI      **    **    **     NON  NO   ALL
+   31.  DELT;qpsk;.35;10;8;.5;3600;HI      -0.15  0.15 db     NON  NO   ALL
+   32.  MEAS;qpsk;.35;10;8;.5;3700;HI      **    **    **     NON  NO   ALL
+   33.  DELT;qpsk;.35;10;8;.5;3700;HI      -0.15  0.15 db     NON  NO   ALL
+   34.  MEAS;qpsk;.35;10;8;.5;4000;HI      **    **    **     NON  NO   ALL
+   35.  DELT;qpsk;.35;10;8;.5;4000;HI      -0.15  0.15 db     NON  NO   ALL
+   36.  MEAS;qpsk;.35;1000;8;.5;25.01;HI   **    **    **     NON  NO   ALL
+   37.  DELT;qpsk;.35;1000;8;.5;25.01;HI   -0.15  0.15 db     NON  NO   ALL
+   38.  MEAS;qpsk;.35;1000;8;.5;100;HI     **    **    **     NON  NO   ALL
+   39.  DELT;qpsk;.35;1000;8;.5;100;HI     -0.15  0.15 db     NON  NO   ALL
+   40.  MEAS;qpsk;.35;1000;8;.5;200;HI     **    **    **     NON  NO   ALL
+   41.  DELT;qpsk;.35;1000;8;.5;200;HI     -0.15  0.15 db     NON  NO   ALL
+   42.  MEAS;qpsk;.35;1000;8;.5;251;HI     **    **    **     NON  NO   ALL
+   43.  DELT;qpsk;.35;1000;8;.5;251;HI     -0.15  0.15 db     NON  NO   ALL
+   44.  MEAS;qpsk;.35;1000;8;.5;400;HI     **    **    **     NON  NO   ALL
+   45.  DELT;qpsk;.35;1000;8;.5;400;HI     -0.15  0.15 db     NON  NO   ALL
+   46.  MEAS;qpsk;.35;1000;8;.5;600;HI     **    **    **     NON  NO   ALL
+   47.  DELT;qpsk;.35;1000;8;.5;600;HI     -0.15  0.15 db     NON  NO   ALL
+   48.  MEAS;qpsk;.35;1000;8;.5;800;HI     **    **    **     NON  NO   ALL
+   49.  DELT;qpsk;.35;1000;8;.5;800;HI     -0.15  0.15 db     NON  NO   ALL
+   50.  MEAS;qpsk;.35;1000;8;.5;1000;HI    **    **    **     NON  NO   ALL
+   51.  DELT;qpsk;.35;1000;8;.5;1000;HI    -0.15  0.15 db     NON  NO   ALL
+   52.  MEAS;qpsk;.35;1000;8;.5;1400;HI    **    **    **     NON  NO   ALL
+   53.  DELT;qpsk;.35;1000;8;.5;1400;HI    -0.15  0.15 db     NON  NO   ALL
+   54.  MEAS;qpsk;.35;1000;8;.5;1800;HI    **    **    **     NON  NO   ALL
+   55.  DELT;qpsk;.35;1000;8;.5;1800;HI    -0.15  0.15 db     NON  NO   ALL
+   56.  MEAS;qpsk;.35;1000;8;.5;2000;HI    **    **    **     NON  NO   ALL
+   57.  DELT;qpsk;.35;1000;8;.5;2000;HI    -0.15  0.15 db     NON  NO   ALL
+   58.  MEAS;qpsk;.35;1000;8;.5;2400;HI    **    **    **     NON  NO   ALL
+   59.  DELT;qpsk;.35;1000;8;.5;2400;HI    -0.15  0.15 db     NON  NO   ALL
+   60.  MEAS;qpsk;.35;1000;8;.5;3000;HI    **    **    **     NON  NO   ALL
+   61.  DELT;qpsk;.35;1000;8;.5;3000;HI    -0.15  0.15 db     NON  NO   ALL
+   62.  MEAS;qpsk;.35;1000;8;.5;3300;HI    **    **    **     NON  NO   ALL
+   63.  DELT;qpsk;.35;1000;8;.5;3300;HI    -0.15  0.15 db     NON  NO   ALL
+   64.  MEAS;qpsk;.35;1000;8;.5;3400;HI    **    **    **     NON  NO   ALL
+   65.  DELT;qpsk;.35;1000;8;.5;3400;HI    -0.15  0.15 db     NON  NO   ALL
+   66.  MEAS;qpsk;.35;1000;8;.5;3700;HI    **    **    **     NON  NO   ALL
+   67.  DELT;qpsk;.35;1000;8;.5;3700;HI    -0.15  0.15 db     NON  NO   ALL
+   68.  MEAS;qpsk;.35;1000;8;.5;4000;HI    **    **    **     NON  NO   ALL
+   69.  DELT;qpsk;.35;1000;8;.5;4000;HI    -0.15  0.15 db     NON  NO   ALL
+   70.  STORE;0;0;0;0;0;0;0                **    **    **     **   **   ALL
+
+================================================================================
+

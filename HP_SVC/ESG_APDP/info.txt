@@ -1,0 +1,98 @@
+
+****PLEASE READ THESE NOTES BEFORE INSTALLING THE APPLICATION!****
+
+
+Welcome to the Agilent Service Support Software.
+
+These notes are designed to help you understand characteristics
+of this application that apply to the installation.
+
+OVERVIEW
+Included in this software installation is  the Agilent Service Support Software
+User Interface and Agilent ESG AD/DP family Test Software Package. 
+
+INSTALLATION ON SYSTEM WITH ESG_A, ESG_B, or 8648 SERIES SUPPORT SOFTWARE < Rev B.06.00
+This software is compatible with ESG_A, ESG_B, and 8648 series Service Support software revisions B.06.00 and higher. Due to the transition in the software from Hewlett Packard to Agilent Technologies, software revisions < B.06.00 will not have Instrument Family selections in the DUT selection menu once one of the instrument family's software is update to B.06.00. If there are multiple instrument series installed on one computer, then the software for each instrument series must be updated to >= B.06.00. The latest software is available on the web.
+
+For the latest ESG software try www.agilent.com/find esg. Select one of the ESG models listed (i.e. ESG 4433B or ESG 4437B). Then select the Support link listed under More information on this product. 
+
+For the latest 8648 software, try www.tm.agilent.com. Then do a search under Products and Solutions for an 8648 model number (i.e. 8648C). Select the model web page, then select the Support link listed under More information on this product.
+
+INSTALLATION ON SYSTEM WITH ESG_A SERIES SUPPORT SOFTWARE < Rev A.03.00
+There is a conflict in file structure between this software and the ESG
+Series Support Software Revision A.02.02 and below. Do not install this 
+software on the same computer as the ESG software. This problem is 
+addressed with the ESG_A series software Rev A.03.00.
+
+MINIMUM PERSONAL COMPUTER REQUIREMENTS
+386/33 MHz CPU
+8 Mbytes RAM
+350 Mbyte Hard Drive
+16-Color VGA Monitor
+2-Button Mouse (optional)
+Printer, MS Windows-Supported (for hardcopy documentation of test results)
+
+MANDATORY SYSTEM REQUIREMENTS
+MS Windows® 3.X , MS Windows® 95 or MS Windows® NT
+HP 82341C/D HP-IB Interface Card
+SICL I/O Library Installed
+   
+
+
+REVISION HISTORY:
+	
+	ESG_AP/DP Test Package: Revision 5.0 
+		Original release
+
+	ESG_AP/DP Test Package: Revision 5.01
+		Fixed Y2K bug that was printing wrong date and time
+		on the log file.
+
+	ESG_AP/DP Test Package: Revision 6.00
+		Flash screens and nomenclature changed to reflect transition to
+		AgilentTechnologies.
+
+		Modifed adjustments and performance tests to accomodate a revision to option
+		H99. The software should work with both old and new revisions of the option. 
+		The software switches based on Output Bd. part number and an internal
+		calibration array.
+
+		Fixed some problems with the Power Level Accuracy Adjustment.
+
+		Modified the Motherboard Utility software so it can be used to update internal
+		calibration arrays when updating or changing hardware options. For option
+		H99, the software checks the installed Output Bd. part number before
+		downloading internal calibration arrays.
+
+	ESG_AP/DP Test Package: Revision 6.20
+		Fixed some problems with properly testing Option H99.
+
+		Fixed problem with Power Level Accuracy Adjustment and 2 GHz instruments not
+		working properly at 2 GHz.
+
+		Avoid possible 3 GHz spur in spectrum analyzer when testing at 3 GHz.
+
+		Modified Power Level Accuracy performance test to be faster and more accurate.
+
+		Reduced number of datapoints measured in many performance tests. Purpose was
+		to improve test time without degrading test integrity.
+
+		Fixed CDMA(UN5) performance test to run on DP models.
+
+	ESG_AP/DP Test Package: Revision 6.30
+		Reduced number of datapoints in Power Level Accuracy Performance Test
+
+	ESG_AP/DP Test Package: Revision 7.00
+		Fixed Analog Prelevel Adjustment to minimize chance of getting a DAC Overflow.
+
+		Fixed LNF Gain Adjust so it works even if the power meter overflows.
+
+		Fixed Gain Adjust so it works even if the power meter overflows.
+
+		Changed default calibration arrays in ALC Adjustment to improve success of 
+		adjustment.
+
+		Modified Test Executive and many tests to allow using E4436B or E4437B as 
+		Local Oscillator in place of 8663A. This will be enabled with a later release.
+
+		In Harmonics and Nonharmonics performance test, no longer turn off LNF mode.

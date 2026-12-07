@@ -1,0 +1,12 @@
+==============================================================================
+
+       TEST20 :  OB - Burst Modulator Cal            [ TEST20 ]          
+
+       MEASUREMENT$;                                                    
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  BURST_MOD_HKUP                    **    **    **      NON  NO   ALL
+   2.  BURST_LIN_CAL                     0.5   **    P/F     NON  NO   ALL
+   3.  STORE                             **    **    **      NON  NO   ALL
+==============================================================================

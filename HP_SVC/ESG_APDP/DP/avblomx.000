@@ -1,0 +1,14 @@
+==============================================================================
+
+       TEST 3:   VBLO Mixer BIAS Calibration         [ TEST03 ]          
+
+       ACTION;                                                          
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+
+   1.  VBLO_BIAS_HKUP                    **    **    **      NON  NO   ALL
+   2.  VBLO_MIXER_BIAS_CAL               **    **    **      NON  NO   ALL
+   3.  STORE                             **    **    **      NON  NO   ALL
+
+==============================================================================

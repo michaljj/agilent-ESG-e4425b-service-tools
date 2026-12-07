@@ -1,0 +1,15 @@
+================================================================================
+
+       TEST 08:  Time Base DAC Cal              [ TEST08 ]
+
+       MEASUREMENT$;
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  TIMEBASE_CAL_HKUP                 **    **    **      NON  NO   ALL
+   2.  WARMUP_CHECK                      0.5   **    P/F     NON  NO   ALL
+   3.  COARSE_DAC_CAL                    25    235   DAC #   NON  NO   ALL
+   4.  FINE_DAC_CAL                      25    235   DAC #   NON  NO   ALL
+   5.  STORE                             **    **    **      NON  NO   ALL
+
+================================================================================

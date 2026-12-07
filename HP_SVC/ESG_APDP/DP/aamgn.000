@@ -1,0 +1,14 @@
+===============================================================================
+
+       TEST 24:  ET-199 AM Gain Calibration                 [ TEST24 ]
+
+       ACTION;
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  AM_GAIN_HKUP                      **    **    **      NON  NO   ALL
+   2.  AM_DAC_1_GAIN                     -10.1 -9.9  DBM     NON  NO   ALL
+   3.  AM_DAC_2_GAIN                     -10.1 -9.9  DBM     NON  NO   ALL
+   4.  STORE                             **    **    **      NON  NO   ALL
+
+===============================================================================

@@ -1,0 +1,17 @@
+================================================================================
+
+       TEST 7:   INTERNAL PM DIST.                   [ TEST09 ]          
+
+       TEST_TYPE$;FREQ(MHZ);DEV(khz);RATE(khz);PATH$;SOURCE$           
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  PM_DIS_HKUP;0;0;0;0;0              **    **   **      **   **    ALL
+   2.  DIS;550;10;1;PM2;INT1              0     1    %       ALL  NO    ALL   
+   3.  DIS;650;10;1;PM2;INT1              0     1    %       ALL  NO    ALL   
+   4.  DIS;750;10;1;PM2;INT1              0     1    %       ALL  NO    ALL   
+   5.  DIS;850;10;1;PM2;INT1              0     1    %       ALL  NO    ALL   
+   6.  DIS;950;10;1;PM2;INT1              0     1    %       ALL  NO    ALL   
+   7.  DIS;1050;10;1;PM2;INT1             0     1    %       ALL  NO    ALL  
+   8.  STORE;0;0;0;0;0                   **     **   **      **   **    ALL
+================================================================================

@@ -1,0 +1,14 @@
+===============================================================================
+
+       TEST 03:   MB Internal Source Cal.               [ TEST03 ]          
+
+       Measurement$;
+
+DPT #          DATAPOINT NAME             LL      UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  -----   ----- ------  ---  ---  -------
+   1.  DSP_OFFSET_HKUP                    **      **     **     **   **   ALL
+   2.  DSP_OFFSET_CAL                     .5      **     **     **   **   ALL
+   3.  DSP_SCALE_HKUP                     **      **     **     **   **   ALL
+   4.  DSP_SCALE_CAL                      .5      **     **     **   **   ALL
+   5.  STORE                              **      **     **     **   **   ALL
+================================================================================

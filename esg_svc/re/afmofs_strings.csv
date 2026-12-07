@@ -1,0 +1,614 @@
+addr,segment,offset,text
+1000:0188,1,392,VW_^
+1000:03fd,1,1021,+-K}
+1000:0409,1,1033,00=c
+1000:04b8,1,1208,|j<+t
+1000:04be,1,1214,<-u6
+1000:04ff,1,1279,"t2<9w+<0r',0"
+1000:05d2,1,1490,<euT
+1000:06e9,1,1769,|u<Nuq
+1000:0701,1,1793,|]<FuY
+1000:072d,1,1837,|1<Au-
+1000:0a58,1,2648,|8-<
+1000:0ba0,1,2976,_^]M
+1000:0bba,1,3002,_^]M
+1000:0d8e,1,3470,string
+1000:0dc8,1,3528,xmsg
+1000:0e00,1,3584,xalloc
+1000:0e5c,1,3676,_^]M
+1000:0ec6,1,3782,Y_^]M
+1000:0ee3,1,3811,_^]M
+1000:0f05,1,3845,_^]M
+1000:0f26,1,3878,_^]M
+1000:0f43,1,3907,_^]M
+1000:0f6b,1,3947,>z< u
+1000:0f91,1,3985,_^]M
+1000:0f96,1,3990,VW_^
+1000:1010,1,4112,Y_^]
+1000:1027,1,4135,_^]M
+1000:103c,1,4156,_^]M
+1000:1c04,1,7172,EteFalcon
+1000:1c48,1,7240,UniversalCounter
+1000:1ce7,1,7399,tsEte
+1000:1d7e,1,7550,SignalGenerator
+1008:026c,2,620,F;6r
+1008:02f1,2,753,F;6r
+1008:0334,2,820,F;6r
+1008:035a,2,858,F;6r
+1008:0491,2,1169,F;6r
+1010:12cd,3,4813,_^YY
+1010:14b8,3,5304,_^YY
+1010:2011,3,8209,Pj@h
+1010:3b24,3,15140,hj+h
+1010:3b47,3,15175,#2#G#\#
+1010:3b5f,3,15199,$)$>$S$h$}$
+1010:3b75,3,15221,$ %E%Z%o%
+1010:3b89,3,15241,&-&J&_&t&
+1010:3b99,3,15257,'-'R'w'
+1010:3ba7,3,15271,(8(](
+1010:3bb5,3,15285,)K)p)
+1010:3bc1,3,15297,*)*N*s*
+1010:3bcf,3,15311,"+,+Q+v+"
+1010:3bdd,3,15325,",/,T,y,"
+1010:3bed,3,15341,-@-e-
+1010:3bfb,3,15355,.C.h.
+1010:3c07,3,15367,.!/F/k/
+1010:3c15,3,15381,/$0I0n0
+1010:3c23,3,15395,1'1L1q1
+1010:3c31,3,15409,2*2O2t2
+1010:3c3f,3,15423,3-3R3w3
+1010:3c4d,3,15437,404U4z4
+1010:3c5b,3,15451,535X5}5
+1010:3c69,3,15465,666[6
+1010:3ccd,3,15565,7C7h7
+1010:3cd9,3,15577,7!8F8
+1010:3d3d,3,15677,:39H9
+1010:3d5b,3,15707,:/:D:
+1010:3d6b,3,15723,9]9r9
+1010:5746,3,22342,A2AGA\AqA
+1010:575e,3,22366,B!B>BSBhB}B
+1010:5776,3,22390,C5CZCoC
+1010:5786,3,22406,D-D-DBD_DtD
+1010:579a,3,22426,EBEgE
+1010:57a6,3,22438,E FMFrF
+1010:57b4,3,22452,G3G`G
+1010:57c2,3,22466,H>HcH
+1010:57d0,3,22480,IAIfI
+1010:57de,3,22494,JDJiJ
+1010:57ec,3,22508,K0KUKzK
+1010:57fa,3,22522,L3LXL}L
+1010:5808,3,22536,M6M[M
+1010:5816,3,22550,N9N^N
+1010:5824,3,22564,O<OaO
+1010:5832,3,22578,P?PdP
+1010:5840,3,22592,QBQgQ
+1010:584c,3,22604,Q RERjR
+1010:585a,3,22618,R#SHSmS
+1010:5868,3,22632,T&TKTpT
+1010:58cc,3,22732,B3UXU}U
+1010:58da,3,22746,V6V[V
+1010:6173,3,24947,a+a8a
+1010:61f5,3,25077,h39h
+1010:63c3,3,25539,hN9h
+1010:6498,3,25752,hV9h
+1010:64f0,3,25840,hi9h5
+1010:6548,3,25928,hs9jd
+1010:7601,3,30209,h*:hL
+1010:7659,3,30297,h=:h
+1010:76b2,3,30386,DigitalVoltMeter
+1010:7751,3,30545,VectorSignalAnalyzer
+1010:77f4,3,30708,SpectrumAnalyzer
+1010:7893,3,30867,PowerSensor
+1010:792c,3,31020,PowerMeter
+1010:79c5,3,31173,Receiver
+1010:7a5c,3,31324,Oscilliscope
+1010:7af7,3,31479,FunctionSynth
+1010:7baa,3,31658,FunctionGenerator
+1010:7c55,3,31829,NewScope
+1010:7cec,3,31980,Counter
+1010:7d81,3,32129,AudioAnalyzer
+1010:7e1c,3,32284,StepAttenuator
+1020:0045,5,69,Borland C++ - Copyright 1994 Borland Intl.
+1020:00ed,5,237,UNONE
+1020:00f3,5,243,ACTION
+1020:00fa,5,250,FM Scale DAC Offset Cal
+1020:0112,5,274,E4400A
+1020:0119,5,281,E4420A
+1020:0120,5,288,E4421A
+1020:0127,5,295,E4422A
+1020:012e,5,302,E4430A
+1020:0135,5,309,E4431A
+1020:013c,5,316,E4432A
+1020:0143,5,323,E4433A
+1020:014d,5,333,CCAL
+1020:0155,5,341,CThe value calculated for the FM Mod Scale Offset DAC is: %d which
+1020:0198,5,408,is beyond the maximum value of 255. This means that the offset
+1020:01d7,5,471,on the FM2 path is greater then the voltage which can be
+1020:0210,5,528,compensated by using the Offset dac.
+1020:0235,5,565,Please fix this problem and rerun this calibration
+1020:0269,5,617,Adjustment Error
+1020:027a,5,634,HOOKUP
+1020:0285,5,645,VERIFY
+1020:028c,5,652,STORE
+1020:0299,5,665,DCAL
+1020:02a2,5,674,:FM:STATE ON
+1020:04b4,5,1204,RF SIGNAL GENERATOR
+1020:05ba,5,1466,NONE
+1020:05bf,5,1471,DIRECTORIES
+1020:05d0,5,1488,testexec.ini
+1020:05df,5,1503,TEST_LIB.DLL
+1020:05ec,5,1516,libCalInfo
+1020:05f7,5,1527,libCalRead
+1020:0602,5,1538,libConfig_8901
+1020:0611,5,1553,libCounterInit
+1020:0620,5,1568,libCounterRead
+1020:062f,5,1583,libDelayMSec
+1020:063c,5,1596,libDutSpec
+1020:0647,5,1607,libDutVerifyOption
+1020:065a,5,1626,libFileExist
+1020:0667,5,1639,libHpfSelect
+1020:0674,5,1652,libLpfSelect
+1020:0681,5,1665,libPromptError
+1020:0690,5,1680,libPromptTest
+1020:069e,5,1694,libPromptTestDialog
+1020:06b2,5,1714,libRangeTest
+1020:06bf,5,1727,libRegisterEte
+1020:06ce,5,1742,libRegisterDut
+1020:06dd,5,1757,libCalRead
+1020:06e8,5,1768,libParseCoup
+1020:06f5,5,1781,libParseCoup2Str
+1020:0706,5,1798,libParseList
+1020:0713,5,1811,libParseList2Str
+1020:0724,5,1828,libParseMult
+1020:0731,5,1841,libParseMultAndUnit
+1020:0745,5,1861,libParsePath
+1020:0752,5,1874,libParseSrc
+1020:075e,5,1886,libParseTrig
+1020:076b,5,1899,libParseUnit
+1020:0778,5,1912,**********************************************************
+1020:07b3,5,1971,* Hamilton Software Incorporated                         *
+1020:07ee,5,2030,"* P.O. Box 9189, Santa Rosa, CA 95402; (707) 542-2700    *"
+1020:0829,5,2089,* Produced under contract to Hewlett-Packard Corporation *
+1020:0864,5,2148,**********************************************************
+1020:089f,5,2207,       * This program was written by:           *
+1020:08d1,5,2257,       *   Kathleen Roemheld- Project Manager   *
+1020:0903,5,2307,       *   Michael Fitzpatrick- Test DLL's      *
+1020:0935,5,2357,       *   David Lumpkin- User Interface        *
+1020:0967,5,2407,       *   Anup Deb- Instrumentation Drivers    *
+1020:0999,5,2457,       *   Steve Gardino- Test DLL's            *
+1020:09cb,5,2507,       *   Ted Bliss- Quality Assurance         *
+1020:09fd,5,2557,       *   Maziar Manesh- File IO routines      *
+1020:0a2f,5,2607,       ******************************************
+1020:0a76,5,2678,"""Step Attn Select Latch"""
+1020:1ae8,5,6888,HSI_DEBUG_TEST
+1020:1af7,5,6903,HSI_DEBUG_ETE
+1020:1b05,5,6917,HSI_DEBUG_CTRL
+1020:1b14,5,6932,\source\falcon\test_lib\test_lib.dll
+1020:1b39,5,6969,NONE
+1020:1b3e,5,6974,UNKNOWN DEVICE
+1020:1b4d,5,6989,UNKNOWN DEVICE
+1020:1b5c,5,7004,eteChannel
+1020:1b67,5,7015,eteChannel
+1020:1b76,5,7030,ERROR
+1020:1bb0,5,7088,MECH
+1020:1bb8,5,7096,@MECH
+1020:1bbe,5,7102,:POW:ATT 0dB
+1020:1bcb,5,7115,:COUP 
+1020:1bde,5,7134,TEST_DUT: Bad DAC#=%d(enum)
+1020:1bfa,5,7162,Invalid DAC
+1020:1c06,5,7174,"DAC '%s'(%d)=%d, {%d,%d}."
+1020:1c20,5,7200,Bad DAC Limits
+1020:1c2f,5,7215,"DIAG:LATCH:SEL ""%s"";"
+1020:1c45,5,7237,DIAG:LATCH:VAL %d;
+1020:1c59,5,7257,SYST:ERR?
+1020:1c63,5,7267,TEST_DUT: Bad DAC#=%d(enum)
+1020:1c7f,5,7295,Invalid DAC
+1020:1c8b,5,7307,"DIAG:LATCH:SEL ""%s"""
+1020:1ca0,5,7328,DIAG:LATCH:VAL?
+1020:1cb5,5,7349,DataGenII: BBG Enable
+1020:1ccb,5,7371,ROM Baseband Clock Gain
+1020:1ce3,5,7395,ROM Baseband Clock Zero
+1020:1cfb,5,7419,ROM Baseband FSK gain
+1020:1d11,5,7441,ROM Baseband audio 1 gain
+1020:1d2b,5,7467,ROM Baseband audio 2 gain
+1020:1d45,5,7493,ROM Baseband I cal DAC
+1020:1d5c,5,7516,ROM Baseband Q cal DAC
+1020:1d73,5,7539,ALC MOD DRIVER BIAS DAC
+1020:1d8b,5,7563,ALC REF DAC
+1020:1d97,5,7575,ALT ALC REF DAC
+1020:1da7,5,7591,BURST GAIN DAC
+1020:1db6,5,7606,BURST MOD DRIVER BIAS DAC
+1020:1dd0,5,7632,BURST MOD OFFSET DAC
+1020:1de5,5,7653,DETECTOR OFFSET DAC
+1020:1df9,5,7673,GAIN ADJUST DAC
+1020:1e09,5,7689,I GAIN DAC
+1020:1e14,5,7700,I OFFSET DAC
+1020:1e21,5,7713,LOG OFFSET DAC
+1020:1e30,5,7728,PRE LEVEL REF DAC
+1020:1e42,5,7746,Q GAIN DAC
+1020:1e4d,5,7757,Q OFFSET DAC
+1020:1e5a,5,7770,QUAD DAC
+1020:1e63,5,7779,VBLO DAC
+1020:1e6c,5,7788,AM1 DAC
+1020:1e74,5,7796,AM2 DAC
+1020:1e7c,5,7804,FM OFFSET DAC 1
+1020:1e8c,5,7820,FM OFFSET DAC 2
+1020:1e9c,5,7836,FM SCALE DAC
+1020:1ea9,5,7849,LF OUT DAC
+1020:1eb4,5,7860,EXT1 MOD COMP DAC
+1020:1ec6,5,7878,EXT2 MOD COMP DAC
+1020:1ed8,5,7896,ref fine DAC
+1020:1ee5,5,7909,ref coarse DAC
+1020:1ef4,5,7924,synth FM out-band level DAC
+1020:1f10,5,7952,SDFM in-band gain control
+1020:1f2a,5,7978,SDFM in-band gain control
+1020:1f44,5,8004,synth FM in-band offset DAC
+1020:1f60,5,8032,synth gain control
+1020:1f73,5,8051,swp or abus out
+1020:1f83,5,8067,Step Attn Select Latch
+1020:1f9a,5,8090,Step Attn Alt Select Latch
+1020:1fb5,5,8117,Attn Switch Ctrl
+1020:1fc6,5,8134,RPP Reset Latch
+1020:1fd6,5,8150,ROM Baseband DAC LPF
+1020:1feb,5,8171,ROM Baseband EEPROM
+1020:1fff,5,8191,ROM Baseband abus control
+1020:2019,5,8217,ROM Baseband Diff Encode
+1020:2032,5,8242,ROM Baseband Lock select
+1020:204b,5,8267,ROM Baseband format select
+1020:2066,5,8294,ROM Baseband PMF select
+1020:207e,5,8318,ROM Baseband prescale
+1020:2094,5,8340,ROM Baseband Oversample
+1020:20ac,5,8364,ROM Baseband Mod Invert
+1020:20c4,5,8388,ROM Baseband FSK filter
+1020:20dc,5,8412,ROM Baseband IQ
+1020:20ec,5,8428,ROM Baseband aux IQ
+1020:2100,5,8448,ROM Baseband FM select
+1020:2117,5,8471,ROM Baseband burst tc
+1020:212d,5,8493,ROM Baseband burst delay
+1020:2146,5,8518,ROM Baseband adjacent delay
+1020:2162,5,8546,ROM Baseband burst select
+1020:217c,5,8572,ROM Baseband burst cntl
+1020:2194,5,8596,ROM Baseband burst rise delay
+1020:21b2,5,8626,ROM Baseband burst fall delay
+1020:21d0,5,8656,DSP Strobe Latch
+1020:21e1,5,8673,DSP Reset 1 Latch
+1020:21f3,5,8691,DSP Reset 2 Latch
+1020:2205,5,8709,DSP Data 1 Latch
+1020:2216,5,8726,DSP Data 2 Latch
+1020:2227,5,8743,ALC BW SELECT
+1020:2235,5,8757,L ALT INT OFF
+1020:2243,5,8771,L ALT PWR
+1020:224d,5,8781,L BURST MODE
+1020:225a,5,8794,L READ ALT INT
+1020:2269,5,8809,DET BW SEL
+1020:2274,5,8820,L EN UNLEV DET
+1020:2283,5,8835,HET SW BW
+1020:228d,5,8845,HET SELECT L
+1020:229a,5,8858,L HOLD ALC
+1020:22a5,5,8869,I CAL SEL
+1020:22af,5,8879,IQ SEL MUX
+1020:22ba,5,8890,I GAIN SEL
+1020:22c5,5,8901,Q GAIN SEL
+1020:22d0,5,8912,L EN LIN AM
+1020:22dc,5,8924,L EN LIN/LOG BURST
+1020:22ef,5,8943,MOD L BW
+1020:22f8,5,8952,L OPEN LOOP
+1020:2304,5,8964,OUTPUT ABUS CONTROL
+1020:2318,5,8984,OUTPUT LP FILTER SELECT
+1020:2330,5,9008,Q CAL SEL
+1020:233a,5,9018,L RF OFF ALC MOD
+1020:234b,5,9035,L RF OFF BURST MOD
+1020:235e,5,9054,MID SELECT
+1020:2369,5,9065,SPK SEL 1
+1020:2373,5,9075,SPK SEL 2
+1020:237d,5,9085,AM mux 1
+1020:2386,5,9094,AM mux 2
+1020:238f,5,9103,external override
+1020:23a1,5,9121,ext mod1 ac
+1020:23ad,5,9133,ext mod2 ac
+1020:23b9,5,9145,FM mux 1
+1020:23c2,5,9154,FM mux 2
+1020:23cb,5,9163,mod intr control
+1020:23dc,5,9180,modulation mux
+1020:23eb,5,9195,pulse mux
+1020:23f5,5,9205,reference abus control
+1020:240c,5,9228,ref tune cntl
+1020:241a,5,9242,1GHz VCO control
+1020:242b,5,9259,config register
+1020:243b,5,9275,diag config register
+1020:2450,5,9296,diag data register
+1020:2463,5,9315,ext sig ctrl register
+1020:2479,5,9337,filter coef register
+1020:248e,5,9358,filter status register
+1020:24a5,5,9381,filter timer register
+1020:24bb,5,9403,FM Invert Latch
+1020:24cb,5,9419,synth FM out-band atten bank
+1020:24e8,5,9448,Sigma Delta ADC
+1020:24f8,5,9464,Synth wide BW
+1020:2506,5,9478,SDFM control
+1020:2513,5,9491,CardCage SDFM control
+1020:2529,5,9513,load CW freq strobe register
+1020:2546,5,9542,load filter timer register
+1020:2561,5,9569,load mod test data register
+1020:257d,5,9597,mod config register
+1020:2591,5,9617,mod deviation register
+1020:25a8,5,9640,mod test data: low 16
+1020:25be,5,9662,mod test data: mid 16
+1020:25d4,5,9684,mod test data: high 16
+1020:25eb,5,9707,output band select
+1020:25fe,5,9726,Paren reset control
+1020:2612,5,9746,prescaler register
+1020:2625,5,9765,quiet time register
+1020:2639,5,9785,run control register
+1020:264e,5,9806,step delta register: F high 16
+1020:266d,5,9837,step delta register: F low 16
+1020:268b,5,9867,step delta register: F mid 16
+1020:26a9,5,9897,step delta register: N
+1020:26c0,5,9920,step sweep strobe register
+1020:26db,5,9947,step sweep read/reset register
+1020:26fa,5,9978,step sweep run/pause register
+1020:2718,5,10008,step sweep start register: F high 16
+1020:273d,5,10045,step sweep start register: F low 16
+1020:2761,5,10081,step sweep start register: F mid 16
+1020:2785,5,10117,sweep start register: N
+1020:279d,5,10141,sweep status register
+1020:27b3,5,10163,sweep stop register: F high 16
+1020:27d2,5,10194,sweep stop register: F low 16
+1020:27f0,5,10224,sweep stop register: F mid 16
+1020:280e,5,10254,sweep stop register: N
+1020:2825,5,10277,synth FM in-band atten/fc bank
+1020:2844,5,10308,ARB: I Offset
+1020:2852,5,10322,ARB: Q Offset
+1020:2860,5,10336,ARB: I Gain
+1020:286c,5,10348,ARB: Q Gain
+1020:2878,5,10360,Burst Shape RAM high
+1020:288d,5,10381,Burst Shape RAM low
+1020:28a1,5,10401,Burst Shape RAM control
+1020:28b9,5,10425,ARB: I DAC
+1020:28c4,5,10436,ARB: Q DAC
+1020:28cf,5,10447,ARB: I OFFSET
+1020:28dd,5,10461,ARB: Q OFFSET
+1020:28eb,5,10475,ARB: I GAIN
+1020:28f7,5,10487,ARB: Q GAIN
+1020:2903,5,10499,ARB: IQ recon filt
+1020:2916,5,10518,ARB: IQ bus sel
+1020:2926,5,10534,MG_SYNTH: H_FM_INV
+1020:2939,5,10553,MG_SYNTH: INCREMENT
+1020:294d,5,10573,MG_SYNTH: UP_DOWN
+1020:295f,5,10591,MG_SYNTH: L_SELECT_E_POT
+1020:2978,5,10616,MG_SYNTH: L_FM
+1020:2987,5,10631,MG_SMP: YOLGAIN
+1020:2997,5,10647,MG_SMP: FM_MODE
+1020:29a7,5,10663,MG_YO: PRETUNE_DAC
+1020:29ba,5,10682,MG_SMP: MULTR
+1020:29c8,5,10696,MG_YO: FM_ATTEN_L
+1020:29da,5,10714,MG_YO: FM_ATTEN_H
+1020:29ec,5,10732,FB: I Offset
+1020:29f9,5,10745,FB: Q Offset
+1020:2a06,5,10758,FB: I/Q Calibration DAC Load
+1020:2a23,5,10787,FB: I Gain
+1020:2a2e,5,10798,FB: I Gain
+1020:2a39,5,10809,MG_YO: FM_GAIN_DAC
+1020:2a4c,5,10828,MG_SYNTH: ATTEN_CONTROL
+1020:2a64,5,10852,MG_YO: FM_ATTEN
+1020:2a74,5,10868,synth FM out-band level DAC
+1020:2a90,5,10896,MG_YO: PRETUNE_DAC
+1020:2aa3,5,10915,MG_SMP: PRESET_EN
+1020:2ab5,5,10933,MG_SMP: L_YOPLL_OPEN
+1020:2aca,5,10954,MG_SMP: YO_PREDAC
+1020:2adc,5,10972,MG_YO: FM_FREQ_COMP_L
+1020:2af2,5,10994,MG_YO: FM_FREQ_COMP_H
+1020:2b08,5,11016,NONE
+1020:2b0d,5,11021,"DAC/Latch %d, is not intialized properly and is currently set to '%s'."
+1020:2b54,5,11092,This test will abort.
+1020:2b6a,5,11114,Error
+1020:2b7c,5,11132,SOUR:AM:WID:STAT OFF
+1020:2b99,5,11161,DIAG:BLOC:LNF:AUTO OFF
+1020:2bb0,5,11184,DataGenII: BBG Enable
+1020:2bc6,5,11206,ROM Baseband Clock Gain
+1020:2bde,5,11230,ROM Baseband Clock Zero
+1020:2bf6,5,11254,ROM Baseband FSK gain
+1020:2c0c,5,11276,ROM Baseband audio 1 gain
+1020:2c26,5,11302,ROM Baseband audio 2 gain
+1020:2c40,5,11328,ROM Baseband I cal DAC
+1020:2c57,5,11351,ROM Baseband Q cal DAC
+1020:2c6e,5,11374,ALC MOD DRIVER BIAS DAC
+1020:2c86,5,11398,ALC REF DAC
+1020:2c92,5,11410,ALT ALC REF DAC
+1020:2ca2,5,11426,BURST GAIN DAC
+1020:2cb1,5,11441,BURST MOD DRIVER BIAS DAC
+1020:2ccb,5,11467,BURST MOD OFFSET DAC
+1020:2ce0,5,11488,DETECTOR OFFSET DAC
+1020:2cf4,5,11508,GAIN ADJUST DAC
+1020:2d04,5,11524,I GAIN DAC
+1020:2d0f,5,11535,I OFFSET DAC
+1020:2d1c,5,11548,LOG OFFSET DAC
+1020:2d2b,5,11563,PRE LEVEL REF DAC
+1020:2d3d,5,11581,Q GAIN DAC
+1020:2d48,5,11592,Q OFFSET DAC
+1020:2d55,5,11605,QUAD DAC
+1020:2d5e,5,11614,VBLO DAC
+1020:2d67,5,11623,AM1 DAC
+1020:2d6f,5,11631,AM2 DAC
+1020:2d77,5,11639,FM OFFSET DAC 1
+1020:2d87,5,11655,FM OFFSET DAC 2
+1020:2d97,5,11671,FM SCALE DAC
+1020:2da4,5,11684,LF OUT DAC
+1020:2daf,5,11695,EXT1 MOD COMP DAC
+1020:2dc1,5,11713,EXT2 MOD COMP DAC
+1020:2dd3,5,11731,ref fine DAC
+1020:2de0,5,11744,ref coarse DAC
+1020:2def,5,11759,synth FM out-band level DAC
+1020:2e0b,5,11787,SDFM in-band gain control
+1020:2e25,5,11813,SDFM in-band gain control
+1020:2e3f,5,11839,synth FM in-band offset DAC
+1020:2e5b,5,11867,synth gain control
+1020:2e6e,5,11886,swp or abus out
+1020:2e7e,5,11902,Step Attn Select Latch
+1020:2e95,5,11925,Step Attn Alt Select Latch
+1020:2eb0,5,11952,Attn Switch Ctrl
+1020:2ec1,5,11969,RPP Reset Latch
+1020:2ed1,5,11985,ROM Baseband DAC LPF
+1020:2ee6,5,12006,ROM Baseband EEPROM
+1020:2efa,5,12026,ROM Baseband abus control
+1020:2f14,5,12052,ROM Baseband Diff Encode
+1020:2f2d,5,12077,ROM Baseband Lock select
+1020:2f46,5,12102,ROM Baseband format select
+1020:2f61,5,12129,ROM Baseband PMF select
+1020:2f79,5,12153,ROM Baseband prescale
+1020:2f8f,5,12175,ROM Baseband Oversample
+1020:2fa7,5,12199,ROM Baseband Mod Invert
+1020:2fbf,5,12223,ROM Baseband FSK filter
+1020:2fd7,5,12247,ROM Baseband IQ
+1020:2fe7,5,12263,ROM Baseband aux IQ
+1020:2ffb,5,12283,ROM Baseband FM select
+1020:3012,5,12306,ROM Baseband burst tc
+1020:3028,5,12328,ROM Baseband burst delay
+1020:3041,5,12353,ROM Baseband adjacent delay
+1020:305d,5,12381,ROM Baseband burst select
+1020:3077,5,12407,ROM Baseband burst cntl
+1020:308f,5,12431,ROM Baseband burst rise delay
+1020:30ad,5,12461,ROM Baseband burst fall delay
+1020:30cb,5,12491,DSP Strobe Latch
+1020:30dc,5,12508,DSP Reset 1 Latch
+1020:30ee,5,12526,DSP Reset 2 Latch
+1020:3100,5,12544,DSP Data 1 Latch
+1020:3111,5,12561,DSP Data 2 Latch
+1020:3122,5,12578,ALC BW SELECT
+1020:3130,5,12592,L ALT INT OFF
+1020:313e,5,12606,L ALT PWR
+1020:3148,5,12616,L BURST MODE
+1020:3155,5,12629,L READ ALT INT
+1020:3164,5,12644,DET BW SEL
+1020:316f,5,12655,L EN UNLEV DET
+1020:317e,5,12670,HET SW BW
+1020:3188,5,12680,HET SELECT L
+1020:3195,5,12693,L HOLD ALC
+1020:31a0,5,12704,I CAL SEL
+1020:31aa,5,12714,IQ SEL MUX
+1020:31b5,5,12725,I GAIN SEL
+1020:31c0,5,12736,Q GAIN SEL
+1020:31cb,5,12747,L EN LIN AM
+1020:31d7,5,12759,L EN LIN/LOG BURST
+1020:31ea,5,12778,MOD L BW
+1020:31f3,5,12787,L OPEN LOOP
+1020:31ff,5,12799,OUTPUT ABUS CONTROL
+1020:3213,5,12819,OUTPUT LP FILTER SELECT
+1020:322b,5,12843,Q CAL SEL
+1020:3235,5,12853,L RF OFF ALC MOD
+1020:3246,5,12870,L RF OFF BURST MOD
+1020:3259,5,12889,MID SELECT
+1020:3264,5,12900,SPK SEL 1
+1020:326e,5,12910,SPK SEL 2
+1020:3278,5,12920,AM mux 1
+1020:3281,5,12929,AM mux 2
+1020:328a,5,12938,external override
+1020:329c,5,12956,ext mod1 ac
+1020:32a8,5,12968,ext mod2 ac
+1020:32b4,5,12980,FM mux 1
+1020:32bd,5,12989,FM mux 2
+1020:32c6,5,12998,mod intr control
+1020:32d7,5,13015,modulation mux
+1020:32e6,5,13030,pulse mux
+1020:32f0,5,13040,reference abus control
+1020:3307,5,13063,ref tune cntl
+1020:3315,5,13077,1GHz VCO control
+1020:3326,5,13094,config register
+1020:3336,5,13110,diag config register
+1020:334b,5,13131,diag data register
+1020:335e,5,13150,ext sig ctrl register
+1020:3374,5,13172,filter coef register
+1020:3389,5,13193,filter status register
+1020:33a0,5,13216,filter timer register
+1020:33b6,5,13238,FM Invert Latch
+1020:33c6,5,13254,synth FM out-band atten bank
+1020:33e3,5,13283,Sigma Delta ADC
+1020:33f3,5,13299,Synth wide BW
+1020:3401,5,13313,SDFM control
+1020:340e,5,13326,CardCage SDFM control
+1020:3424,5,13348,load CW freq strobe register
+1020:3441,5,13377,load filter timer register
+1020:345c,5,13404,load mod test data register
+1020:3478,5,13432,mod config register
+1020:348c,5,13452,mod deviation register
+1020:34a3,5,13475,mod test data: low 16
+1020:34b9,5,13497,mod test data: mid 16
+1020:34cf,5,13519,mod test data: high 16
+1020:34e6,5,13542,output band select
+1020:34f9,5,13561,Paren reset control
+1020:350d,5,13581,prescaler register
+1020:3520,5,13600,quiet time register
+1020:3534,5,13620,run control register
+1020:3549,5,13641,step delta register: F high 16
+1020:3568,5,13672,step delta register: F low 16
+1020:3586,5,13702,step delta register: F mid 16
+1020:35a4,5,13732,step delta register: N
+1020:35bb,5,13755,step sweep strobe register
+1020:35d6,5,13782,step sweep read/reset register
+1020:35f5,5,13813,step sweep run/pause register
+1020:3613,5,13843,step sweep start register: F high 16
+1020:3638,5,13880,step sweep start register: F low 16
+1020:365c,5,13916,step sweep start register: F mid 16
+1020:3680,5,13952,sweep start register: N
+1020:3698,5,13976,sweep status register
+1020:36ae,5,13998,sweep stop register: F high 16
+1020:36cd,5,14029,sweep stop register: F low 16
+1020:36eb,5,14059,sweep stop register: F mid 16
+1020:3709,5,14089,sweep stop register: N
+1020:3720,5,14112,synth FM in-band atten/fc bank
+1020:373f,5,14143,ARB: I Offset
+1020:374d,5,14157,ARB: Q Offset
+1020:375b,5,14171,ARB: I Gain
+1020:3767,5,14183,ARB: Q Gain
+1020:3773,5,14195,Burst Shape RAM high
+1020:3788,5,14216,Burst Shape RAM low
+1020:379c,5,14236,Burst Shape RAM control
+1020:37b4,5,14260,ARB: I DAC
+1020:37bf,5,14271,ARB: Q DAC
+1020:37ca,5,14282,ARB: I OFFSET
+1020:37d8,5,14296,ARB: Q OFFSET
+1020:37e6,5,14310,ARB: I GAIN
+1020:37f2,5,14322,ARB: Q GAIN
+1020:37fe,5,14334,ARB: IQ recon filt
+1020:3811,5,14353,ARB: IQ bus sel
+1020:3821,5,14369,NONE
+1020:3826,5,14374,"DAC/Latch %d, is not intialized properly and iscurrently set to '%s'."
+1020:386c,5,14444,This test will abort.
+1020:3882,5,14466,Error
+1020:3897,5,14487,HIGH POWER
+1020:38a2,5,14498,PULSE MOD
+1020:38ac,5,14508,HIGH FREQUENCY
+1020:38bb,5,14523,PULSE&HIGH POWER
+1020:38cc,5,14540,PAGER ENCODER
+1020:38da,5,14554,HIGH STABILITY
+1020:38e9,5,14569,AUDIO GEN
+1020:38f3,5,14579,150 HZ INT MOD
+1020:3904,5,14596,8648A
+1020:390a,5,14602,8648B
+1020:3910,5,14608,8648C
+1020:3916,5,14614,8648D
+1020:391c,5,14620,STEP ATTENUATOR DRIVER
+1020:3933,5,14643,AUDIO ANALYZER
+1020:394d,5,14669,GCOUNTER
+1020:3956,5,14678,DIGITAL VOLT METER
+1020:3969,5,14697,NEW SCOPE
+1020:3973,5,14707,FUNCTION GENERATOR
+1020:3989,5,14729,@SINGLE
+1020:3991,5,14737,FUNCTION SYNTHESIZER
+1020:39a6,5,14758,OSCILLOSCOPE
+1020:39b3,5,14771,MEASURING RECEIVER
+1020:39c6,5,14790,333333
+1020:39d0,5,14800,HBffffff
+1020:39ed,5,14829,FSIGNAL GENERATOR
+1020:39ff,5,14847,POWER METER
+1020:3a0b,5,14859,POWER SENSOR
+1020:3a18,5,14872,SPECTRUM ANALYZER
+1020:3a2a,5,14890,VEC. SIG. ANALYZER
+1020:3a3d,5,14909,UNIVERSAL COUNTER
+1020:3b1d,5,15133,         !!!!!                  
+1020:3b3e,5,15166,@@@@@@@@@@@@@@@
+1020:3b57,5,15191,@@@@@@@
+1020:3b78,5,15224,@@@@@@
+1020:3b98,5,15256,@@@@ 
+1020:3c5a,5,15450,WIN87EM
+1020:3c6c,5,15468,Out of memory

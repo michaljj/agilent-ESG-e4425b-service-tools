@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Test and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Run products. The CLI writes a log and, by default, a summary beside it.
+summary.txt
+logs/
+*.log
+
+# Scratch output from the recovery tools. `re/` itself is committed because it
+# holds the recovered expected traces and string tables the tests compare
+# against; only transient dumps from ad-hoc queries are ignored.
+re/_*
+_sample_log.txt

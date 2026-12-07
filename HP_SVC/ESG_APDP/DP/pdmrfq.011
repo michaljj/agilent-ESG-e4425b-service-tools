@@ -1,0 +1,71 @@
+================================================================================
+
+       TEST 5:   RF MODULATION QUALITY (BBG)         [ TEST33 ]          
+
+       Meas_type$;Mod_std$;Filter$;Burst$;Opt_chan$;Freq(MHz);Vernier$ 
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+    1.  INT_IQ_HKUP;0;0;0;0;0;0           **    **    **      **   **    ALL
+    2.  MEAS;TETRA;RNYQ;ON;EVM;350;HI     **    **    **      ALL  NO   2054TO
+    3.  EVRM;TETRA;RNYQ;ON;EVM;350;HI     **    1.9   %       ALL  NO   2054TO
+    4.  MEAS;TETRA;RNYQ;ON;EVM;1000;HI    **    **    **      ALL  NO   2054TO
+    5.  EVRM;TETRA;RNYQ;ON;EVM;1000;HI    **    1.9   %       ALL  NO   2054TO
+    6.  MEAS;TETRA;RNYQ;OFF;EVM;350;HI    **    **    **      ALL  NO   2054TO
+    7.  EVRM;TETRA;RNYQ;OFF;EVM;350;HI    **    1.5   %       ALL  NO   2054TO
+    8.  MEAS;TETRA;RNYQ;OFF;EVM;1000;HI   **    **    **      ALL  NO   2054TO
+    9.  EVRM;TETRA;RNYQ;OFF;EVM;1000;HI   **    1.5   %       ALL  NO   2054TO
+   10.  MEAS;PDC;RNYQ;ON;EVM;810;HI       **    **    **      ALL  NO   2054TO
+   11.  EVRM;PDC;RNYQ;ON;EVM;810;HI       **    1.8   %       ALL  NO   2054TO
+   12.  MEAS;PDC;RNYQ;ON;EVM;1501;HI      **    **    **      ALL  NO   2054TO
+   13.  EVRM;PDC;RNYQ;ON;EVM;1501;HI      **    1.8   %       ALL  NO   2054TO
+   14.  MEAS;PDC;RNYQ;OFF;EVM;810;HI      **    **    **      ALL  NO   2054TO
+   15.  EVRM;PDC;RNYQ;OFF;EVM;810;HI      **    1.9   %       ALL  NO   2054TO
+   16.  MEAS;PDC;RNYQ;OFF;EVM;1501;HI     **    **    **      ALL  NO   2054TO
+   17.  EVRM;PDC;RNYQ;OFF;EVM;1501;HI     **    1.9   %       ALL  NO   2054TO
+   18.  MEAS;NADC;RNYQ;ON;EVM;750;HI      **    **    **      ALL  NO   2054TO
+   19.  EVRM;NADC;RNYQ;ON;EVM;750;HI      **    1.9   %       ALL  NO   2054TO
+   20.  MEAS;NADC;RNYQ;ON;EVM;950;HI      **    **    **      ALL  NO   2054TO
+   21.  EVRM;NADC;RNYQ;ON;EVM;950;HI      **    1.9   %       ALL  NO   2054TO
+   22.  MEAS;NADC;RNYQ;OFF;EVM;750;HI     **    **    **      ALL  NO   2054TO
+   23.  EVRM;NADC;RNYQ;OFF;EVM;750;HI     **    1.4   %       ALL  NO   2054TO
+   24.  MEAS;NADC;RNYQ;OFF;EVM;950;HI     **    **    **      ALL  NO   2054TO
+   25.  EVRM;NADC;RNYQ;OFF;EVM;950;HI     **    1.4   %       ALL  NO   2054TO
+   26.  MEAS;PHS;RNYQ;ON;EVM;1800;HI      **    **    **      ALL  NO   2054TO
+   27.  EVRM;PHS;RNYQ;ON;EVM;1800;HI      **    1.5   %       ALL  NO   2054TO
+   28.  MEAS;PHS;RNYQ;ON;EVM;2000;HI      **    **    **      ALL  NO   2054TO
+   29.  EVRM;PHS;RNYQ;ON;EVM;2000;HI      **    1.5   %       ALL  NO   2054TO
+   30.  MEAS;PHS;RNYQ;OFF;EVM;1800;HI     **    **    **      ALL  NO   2054TO
+   31.  EVRM;PHS;RNYQ;OFF;EVM;1800;HI     **    1.5   %       ALL  NO   2054TO
+   32.  MEAS;PHS;RNYQ;OFF;EVM;2000;HI     **    **    **      ALL  NO   2054TO
+   33.  EVRM;PHS;RNYQ;OFF;EVM;2000;HI     **    1.5   %       ALL  NO   2054TO
+   34.  MEAS;GSM;GAUS;ON;EVM;880;HI       **    **    **      ALL  NO   2054TO
+   35.  PEPK;GSM;GAUS;ON;EVM;880;HI       **    2.8   Deg     ALL  NO   2054TO
+   36.  PERM;GSM;GAUS;ON;EVM;880;HI       **    0.8   Deg     ALL  NO   2054TO
+   37.  MEAS;GSM;GAUS;ON;EVM;2000;HI      **    **    **      ALL  NO   2054TO
+   38.  PEPK;GSM;GAUS;ON;EVM;2000;HI      **    2.8   Deg     ALL  NO   2054TO
+   39.  PERM;GSM;GAUS;ON;EVM;2000;HI      **    0.8   Deg     ALL  NO   2054TO
+   40.  MEAS;GSM;GAUS;OFF;EVM;880;HI      **    **    **      ALL  NO   2054TO
+   41.  PEPK;GSM;GAUS;OFF;EVM;880;HI      **    2.8   Deg     ALL  NO   2054TO
+   42.  PERM;GSM;GAUS;OFF;EVM;880;HI      **    0.8   Deg     ALL  NO   2054TO
+   43.  MEAS;GSM;GAUS;OFF;EVM;2000;HI     **    **    **      ALL  NO   2054TO
+   44.  PEPK;GSM;GAUS;OFF;EVM;2000;HI     **    2.8   Deg     ALL  NO   2054TO
+   45.  PERM;GSM;GAUS;OFF;EVM;2000;HI     **    0.8   Deg     ALL  NO   2054TO
+   46.  MEAS;DECT;GAUS;ON;EVM;1800;HI     **    **    **      ALL  NO   2054TO
+   47.  DEV1;DECT;GAUS;ON;EVM;1800;HI     -6.1  6.1   KHz     ALL  NO   2054TO
+   48.  DEV2;DECT;GAUS;ON;EVM;1800;HI     -6.1  6.1   KHz     ALL  NO   2054TO
+   49.  MEAS;DECT;GAUS;ON;EVM;2000;HI     **    **    **      ALL  NO   2054TO
+   50.  DEV1;DECT;GAUS;ON;EVM;2000;HI     -6.1  6.1   KHz     ALL  NO   2054TO
+   51.  DEV2;DECT;GAUS;ON;EVM;2000;HI     -6.1  6.1   KHz     ALL  NO   2054TO
+   52.  MEAS;DECT;GAUS;OFF;EVM;1800;HI    **    **    **      ALL  NO   2054TO
+   53.  DEV1;DECT;GAUS;OFF;EVM;1800;HI    -6.1  6.1   KHz     ALL  NO   2054TO
+   54.  DEV2;DECT;GAUS;OFF;EVM;1800;HI    -6.1  6.1   KHz     ALL  NO   2054TO
+   55.  DEV2;DECT;GAUS;OFF;EVM;1900;HI    -6.1  6.1   KHz     ALL  NO   2054TO
+   56.  MEAS;DECT;GAUS;OFF;EVM;2000;HI    **    **    **      ALL  NO   2054TO
+   57.  DEV1;DECT;GAUS;OFF;EVM;2000;HI    -6.1  6.1   KHz     ALL  NO   2054TO
+   58.  DEV2;DECT;GAUS;OFF;EVM;2000;HI    -6.1  6.1   KHz     ALL  NO   2054TO
+   59.  MEAS;NTTa;RNYQ;OFF;EVM;1800;HI    **    **    **      ALL  NO   512TO
+   60.  EVRM;NTTa;RNYQ;OFF;EVM;1800;HI    **    1.75  %       ALL  NO   512TO
+   61.  STORE;0;0;0;0;0;0                 **    **    **      **   **    ALL
+================================================================================
+

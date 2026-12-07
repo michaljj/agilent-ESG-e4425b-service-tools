@@ -1,0 +1,94 @@
+=============================================================================
+
+         TEST 1:   ATTENUATOR VER                      [ TEST04 ]
+
+         MEAS$;FREQ(MHz);AMPL(dBm)
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.   PLA_HKUP;.277;13                   **      **    **   ALL  NO   ALL
+   2.   MEASPWR;.277;17                   16.0    18.0   dB   ALL  NO   UNB
+   3.   MEASPWR;.277;13                   12.2    13.8   dB   ALL  NO   ALL
+   4.   MEASPWR;.277;7                     6.5     7.5   dB   ALL  NO   ALL
+   5.   MEASPWR;.277;0                    -0.5     0.5   dB   ALL  NO   ALL
+   6.   MEASPWR;.277;-5                   -5.5    -4.5   dB   ALL  NO   ALL
+   7.   MEASPWR;.277;-10                 -10.5    -9.5   dB   ALL  NO   ALL
+   8.   STORE_REF;.277;-10                 **      **    **   ALL  NO   ALL
+   9.   MEASPWR;.277;-15                 -15.5   -14.5   dB   ALL  NO   ALL
+  10.   MEASPWR;.389;0                    -0.5     0.5   dB   ALL  NO   ALL
+  11.   MEASPWR;.767;0                    -0.5     0.5   dB   ALL  NO   ALL
+  12.   MEASPWR;1.276;0                   -0.5     0.5   dB   ALL  NO   ALL
+  13.   MEASPWR;2.516;0                   -0.5     0.5   dB   ALL  NO   ALL
+  14.   MEASPWR;6;0                       -0.5     0.5   dB   ALL  NO   ALL
+  15.   MEASPWR;30.1;0                    -0.5     0.5   dB   ALL  NO   ALL
+  16.   MEASPWR;90.1;0                    -0.5     0.5   dB   ALL  NO   ALL
+  17.   MEASPWR;150.1;0                   -0.5     0.5   dB   ALL  NO   ALL
+  18.   MEASPWR;210.1;0                   -0.5     0.5   dB   ALL  NO   ALL
+  19.   MEASPWR;270.1;17                  16.0    18.0   dB   ALL  NO   UNB
+  20.   MEASPWR;270.1;13                  12.2    13.8   dB   ALL  NO   ALL
+  21.   MEASPWR;270.1;7                    6.5     7.5   dB   ALL  NO   ALL
+  22.   MEASPWR;270.1;0                   -0.5     0.5   dB   ALL  NO   ALL
+  23.   MEASPWR;270.1;-5                  -5.5    -4.5   dB   ALL  NO   ALL
+  24.   MEASPWR;270.1;-10                -10.5    -9.5   dB   ALL  NO   ALL
+  25.   STORE_REF;270.1;-10                **      **    **   ALL  NO   ALL
+  26.   MEASPWR;270.1;-15                -15.5   -14.5   dB   ALL  NO   ALL
+  27.   MEASPWR;330.1;0                   -0.5     0.5   dB   ALL  NO   ALL
+  28.   MEASPWR;510.1;17                  16.0    18.0   dB   ALL  NO   UNB
+  29.   MEASPWR;510.1;13                  12.2    13.8   dB   ALL  NO   ALL
+  30.   MEASPWR;510.1;7                    6.5     7.5   dB   ALL  NO   ALL
+  31.   MEASPWR;510.1;0                   -0.5     0.5   dB   ALL  NO   ALL
+  32.   MEASPWR;510.1;-5                  -5.5    -4.5   dB   ALL  NO   ALL
+  33.   MEASPWR;510.1;-10                -10.5    -9.5   dB   ALL  NO   ALL
+  34.   MEASPWR;510.1;-15                -15.5   -14.5   dB   ALL  NO   ALL
+  35.   MEASPWR;750.1;0                   -0.5     0.5   dB   ALL  NO   ALL
+  36.   MEASPWR;990.1;17                  16.0    18.0   dB   ALL  NO   UNB
+  37.   MEASPWR;990.1;13                  12.2    13.8   dB   ALL  NO   ALL
+  38.   MEASPWR;990.1;7                    6.5     7.5   dB   ALL  NO   ALL
+  39.   MEASPWR;990.1;0                   -0.5     0.5   dB   ALL  NO   ALL
+  40.   MEASPWR;990.1;-5                  -5.5    -4.5   dB   ALL  NO   ALL
+  41.   MEASPWR;990.1;-10                -10.5    -9.5   dB   ALL  NO   ALL
+  42.   STORE_REF;990.1;-10                **      **    **   ALL  NO   ALL
+  43.   MEASPWR;990.1;-15                -15.5   -14.5   dB   ALL  NO   ALL
+  44.   SETUP_2;.277;-10                   **      **    **   ALL  NO   ALL
+  45.   SET_REF;.277;-10                   **      **    **   ALL  NO   ALL
+  46.   MEASPWR;.277;-20                 -20.5     -19   dB   ALL  NO   ALL
+  47.   MEASPWR;.277;-30                 -30.5     -29   dB   ALL  NO   ALL
+  48.   MEASPWR;.277;-40                 -40.5     -39   dB   ALL  NO   ALL
+  49.   MEASPWR;.277;-50                 -50.5     -49   dB   ALL  NO   ALL
+  50.   MEASPWR;.277;-60                 -60.5     -59   dB   ALL  NO   ALL
+  51.   SET_REF;.277;-60                   **      **    **   ALL  NO   ALL
+  52.   MEASPWR;.277;-70                 -70.5     -69   dB   ALL  NO   ALL
+  53.   MEASPWR;.277;-80                 -80.5     -79   dB   ALL  NO   ALL
+  54.   MEASPWR;.277;-90                 -90.5     -89   dB   ALL  NO   ALL
+  55.   MEASPWR;.277;-100               -100.5   -99.5   dB   ALL  NO   ALL
+  56.   MEASPWR;.277;-120               -120.5  -119.5   dB   ALL  NO   ALL
+  57.   MEASPWR;.277;-127               -127.5  -126.5   dB   ALL  NO   ALL
+  58.   SETUP_3;270.1;-10                  **      **    **   ALL  NO   ALL
+  59.   SET_REF;270.1;-10                  **      **    **   ALL  NO   ALL
+  60.   MEASPWR;270.1;-25                -25.5     -24   dB   ALL  NO   ALL
+  61.   MEASPWR;270.1;-35                -35.5     -34   dB   ALL  NO   ALL
+  62.   MEASPWR;270.1;-45                -45.5     -44   dB   ALL  NO   ALL
+  63.   MEASPWR;270.1;-55                -55.5     -54   dB   ALL  NO   ALL
+  64.   MEASPWR;270.1;-60                -60.5     -59   dB   ALL  NO   ALL
+  65.   SET_REF;270.1;-60                  **      **    **   ALL  NO   ALL
+  66.   MEASPWR;270.1;-65                -65.5     -64   dB   ALL  NO   ALL
+  67.   MEASPWR;270.1;-75                -75.5     -74   dB   ALL  NO   ALL
+  68.   MEASPWR;270.1;-85                -85.5     -84   dB   ALL  NO   ALL
+  69.   MEASPWR;270.1;-95                -95.5     -94   dB   ALL  NO   ALL
+  70.   MEASPWR;270.1;-115              -115.5  -114.5   dB   ALL  NO   ALL
+  71.   MEASPWR;270.1;-127              -127.5  -126.5   dB   ALL  NO   ALL
+  72.   SET_REF;990.1;-10                  **      **    **   ALL  NO   ALL
+  73.   MEASPWR;990.1;-25                -25.5     -24   dB   ALL  NO   ALL
+  74.   MEASPWR;990.1;-35                -35.5     -34   dB   ALL  NO   ALL
+  75.   MEASPWR;990.1;-45                -45.5     -44   dB   ALL  NO   ALL
+  76.   MEASPWR;990.1;-55                -55.5     -54   dB   ALL  NO   ALL
+  77.   MEASPWR;990.1;-60                -60.5     -59   dB   ALL  NO   ALL
+  78.   SET_REF;990.1;-60                  **      **    **   ALL  NO   ALL
+  79.   MEASPWR;990.1;-65                -65.5     -64   dB   ALL  NO   ALL
+  80.   MEASPWR;990.1;-75                -75.5     -74   dB   ALL  NO   ALL
+  81.   MEASPWR;990.1;-85                -85.5     -84   dB   ALL  NO   ALL
+  82.   MEASPWR;990.1;-95                -95.5     -94   dB   ALL  NO   ALL
+  83.   MEASPWR;990.1;-115              -115.5  -114.5   dB   ALL  NO   ALL
+  84.   MEASPWR;990.1;-127              -127.5  -126.5   dB   ALL  NO   ALL
+  85.   STORE;0;0                          **      **    **   **   **   ALL
+*****************************************************************************

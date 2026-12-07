@@ -1,0 +1,15 @@
+================================================================================
+
+       TEST 17:  SD - DC FM Calibration              [ TEST17 ]
+
+       MEASUREMENT$;
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  DC_FM_HKUP                        **    **    **      NON  NO   ALL
+   2.  DCFM_CAL                          0.5   **    P/F     NON  NO   ALL
+   3.  DCFM_VERIFY                       -.03  .03   %ERR    NON  NO   ALL
+   4.  STORE                             **    **    **      NON  NO   ALL
+
+
+================================================================================

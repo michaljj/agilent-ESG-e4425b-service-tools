@@ -1,0 +1,25 @@
+================================================================================
+
+       TEST 4:   Frac N Board Check                  [ TEST33 ]          
+
+       MEASUREMENT;NODE;FREQ(MHZ)                                    
+
+DPT #          DATAPOINT NAME             LL    UL    UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  --   -------
+   1.  HOOKUP;0;0                         **     **     **    NON  NO    ALL 
+   2.  VOLT_REF+10;10V;0                   9.9   10.1   Vdc   NON  NO    ALL  
+   3.  VOLT_REF-10;M10V;0                 -10.1  -9.9   Vdc   NON  NO    ALL 
+   4.  F/2;0;0                            0.7    1.5    Vdc   NON  NO    ALL
+   5.  LOOP_GAIN_MAX;LOOP;0               -10.1  -9.8   Vdc   NON  NO    ALL 
+   6.  LOOP_GAIN_MIN;LOOP;0               -0.02  0.02   Vdc   NON  NO    ALL 
+   7.  VCO_LOCK;0;500.000001              0.5    **     P/F   NON  NO    ALL 
+   8.  VCO_VTUNE;TUNE;500.000001          3.0    4.8    Vdc   NON  NO    ALL 
+   9.  VCO_LOCK;0;750                     0.5    **     P/F   NON  NO    ALL 
+  10.  VCO_VTUNE;TUNE;750                 10.2   12.8   Vdc   NON  NO    ALL 
+  11.  VCO_LOCK;0;1000                    0.5    **     P/F   NON  NO    ALL 
+  12.  VCO_VTUNE;TUNE;1000                17.7   23.2   Vdc   NON  NO    ALL 
+  13.  FM_NONINVERT;FM;0                  -3.75  -3.25  Vdc   NON  NO    ALL 
+  14.  FM_INVERT;FM;0                     3.25   3.75   Vdc   NON  NO    ALL 
+  15.  STORE;0;0                          **     **     **    NON  NO    ALL 
+
+================================================================================

@@ -1,0 +1,38 @@
+=============================================================================
+
+       TEST 5:   RF MODULATION QUALITY (BBG)         [ TEST33 ]          
+
+       Meas_type$;Mod_std$;Filter$;Burst$;Opt_chan$;Freq(MHz);Vernier$ 
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+    1.  INT_IQ_HKUP;0;0;0;0;0;0           **    **    **      **   **    ALL
+    2.  MEAS;TETRA;RNYQ;ON;EVM;350;HI     **    **    **      ALL  NO   2054TO
+    3.  EVRM;TETRA;RNYQ;ON;EVM;350;HI     **    1.9   %       ALL  NO   2054TO
+    4.  MEAS;TETRA;RNYQ;ON;EVM;1000;HI    **    **    **      ALL  NO   2054TO
+    5.  EVRM;TETRA;RNYQ;ON;EVM;1000;HI    **    1.9   %       ALL  NO   2054TO
+    6.  MEAS;TETRA;RNYQ;OFF;EVM;350;HI    **    **    **      ALL  NO   2054TO
+    7.  EVRM;TETRA;RNYQ;OFF;EVM;350;HI    **    1.5   %       ALL  NO   2054TO
+    8.  MEAS;TETRA;RNYQ;OFF;EVM;1000;HI   **    **    **      ALL  NO   2054TO
+    9.  EVRM;TETRA;RNYQ;OFF;EVM;1000;HI   **    1.5   %       ALL  NO   2054TO
+   10.  MEAS;PDC;RNYQ;ON;EVM;810;HI       **    **    **      ALL  NO   2054TO
+   11.  EVRM;PDC;RNYQ;ON;EVM;810;HI       **    1.8   %       ALL  NO   2054TO
+   12.  MEAS;PDC;RNYQ;OFF;EVM;810;HI      **    **    **      ALL  NO   2054TO
+   13.  EVRM;PDC;RNYQ;OFF;EVM;810;HI      **    1.9   %       ALL  NO   2054TO
+   14.  MEAS;NADC;RNYQ;ON;EVM;750;HI      **    **    **      ALL  NO   2054TO
+   15.  EVRM;NADC;RNYQ;ON;EVM;750;HI      **    1.9   %       ALL  NO   2054TO
+   16.  MEAS;NADC;RNYQ;ON;EVM;950;HI      **    **    **      ALL  NO   2054TO
+   17.  EVRM;NADC;RNYQ;ON;EVM;950;HI      **    1.9   %       ALL  NO   2054TO
+   18.  MEAS;NADC;RNYQ;OFF;EVM;750;HI     **    **    **      ALL  NO   2054TO
+   19.  EVRM;NADC;RNYQ;OFF;EVM;750;HI     **    1.4   %       ALL  NO   2054TO
+   20.  MEAS;NADC;RNYQ;OFF;EVM;950;HI     **    **    **      ALL  NO   2054TO
+   21.  EVRM;NADC;RNYQ;OFF;EVM;950;HI     **    1.4   %       ALL  NO   2054TO
+   22.  MEAS;GSM;GAUS;ON;EVM;880;HI       **    **    **      ALL  NO   2054TO
+   23.  PEPK;GSM;GAUS;ON;EVM;880;HI       **    2.8   Deg     ALL  NO   2054TO
+   24.  PERM;GSM;GAUS;ON;EVM;880;HI       **    0.8   Deg     ALL  NO   2054TO
+   25.  MEAS;GSM;GAUS;OFF;EVM;880;HI      **    **    **      ALL  NO   2054TO
+   26.  PEPK;GSM;GAUS;OFF;EVM;880;HI      **    2.8   Deg     ALL  NO   2054TO
+   27.  PERM;GSM;GAUS;OFF;EVM;880;HI      **    0.8   Deg     ALL  NO   2054TO
+   28.  STORE;0;0;0;0;0;0                 **    **    **      **   **    ALL
+=============================================================================
+

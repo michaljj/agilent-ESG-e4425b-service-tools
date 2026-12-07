@@ -1,0 +1,15 @@
+================================================================================
+
+       TEST 23:  SD - Ext Input Peak Det Cal         [ TEST18 ]          
+
+       MEASUREMENT$;                                                    
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  EXT_INPUT_PK_DET_HKUP             **    **    **      NON  NO   ALL
+   2.  EXT1_PEAK_DET_CAL                 20    200   DAC #   NON  NO   ALL
+   3.  EXT2_PEAK_DET_CAL                 20    200   DAC #   NON  NO   ALL
+   4.  STORE                             **    **    **      NON  NO   ALL
+
+
+================================================================================

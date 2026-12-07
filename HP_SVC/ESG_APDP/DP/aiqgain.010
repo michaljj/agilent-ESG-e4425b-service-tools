@@ -1,0 +1,13 @@
+================================================================================
+
+   TEST 04: (ET-199)  IQ Gain/Offset/Quad Cal             [ TEST04 ]
+
+       ACTION;                                                          
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  IQ_GAIN_HKUP                      **    **    **      NON  NO   ALL
+   2.  IQ_GAIN/OFFSET/QUAD_CAL           **    **    **      NON  NO   ALL
+   3.  STORE                             **    **    **      NON  NO   ALL
+
+================================================================================

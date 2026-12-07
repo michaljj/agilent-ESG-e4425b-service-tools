@@ -1,0 +1,45 @@
+==============================================================================
+
+         TEST 5:   Sampler/YO Driver Boards Check      [ TEST36 ]
+
+         ACTION;NODE;ATTENL;ATTENH;NOM_DB;FREQ;DAC
+
+DPT #          DATAPOINT NAME               LL    UL   UNITS   PRT  SP  OPTION
+-----  -----------------------------------  ----- ---- ------  ---  --  -----
+   1.  HOOKUP;0;0;0;0;0;0                   **    **    **      ALL **  ALL
+   2.  MODE_A_YO_LOCK;0;0;0;0;4001;0        0.5   **    P/F     ALL **  ALL
+   3.  +8VOLTS;SMP_P8V;0;0;0;0;0            7.9   8.2   Vdc     ALL **  ALL
+   4.  +25VOLTS;SMP_P525V;0;0;0;0;0         4.9   5.1   Vdc     ALL **  ALL
+   5.  +4_5VOLTS;SMP_P4_5V;0;0;0;0;0        4.4   4.6   Vdc     ALL **  ALL
+   6.  ANALOG_GND;SMP_AGND;0;0;0;0;0        -0.1  0.1   Vdc     ALL **  ALL
+   7.  VCO_BIAS_MIN;SMP_VCO_BIAS;0;0;0;0;0  4.0   6.0   Vdc     ALL **  ALL
+   8.  VCO_BIAS_MAX;SMP_VCO_BIAS;0;0;0;0;0  5.5   7.5   Vdc     ALL **  ALL
+   9.  VCO_TUNE_MIN;SMP_VCO_TUNE;0;0;0;0;0  5.5   7.0   Vdc     ALL **  ALL
+  10.  VCO_TUNE_MAX;SMP_VCO_TUNE;0;0;0;0;0  10.0  12.0  Vdc     ALL **  ALL
+  11.  SAMPLER_UNLOCK;0;0;0;0;0;0           0.5   **    P/F     ALL **  ALL
+  12.  SAMPLER_LOCK_MIN;0;0;0;0;0;0         0.5   **    P/F     ALL **  ALL
+  13.  SAMPLER_LOCK_MAX;0;0;0;0;0;0         0.5   **    P/F     ALL **  ALL
+  14.  -5VOLTS;YO_N5V;0;0;0;0;0             -5.1  -4.9  Vdc     ALL **  ALL
+  15.  YO_PRETUNE_MIN;YO_PRETUNE;0;0;0;0;0  -.1   0.1   Vdc     ALL **  ALL
+  16.  YO_PRETUNE_MAX;YO_PRETUNE;0;0;0;0;0  -5.3  -4.7  Vdc     ALL **  ALL
+  17.  YO_PLL_IFACE;YO_PLL_DRVR;0;0;0;0;0   -0.1  0.1   Vdc     ALL **  ALL
+  18.  YO_UNLOCK;0;0;0;0;0;0                0.5   **    P/F     ALL **  ALL
+  19.  MODE_A_YO_LOCK;0;0;0;0;4001;0        0.5   **    P/F     ALL **  ALL
+  20.  MODE_A_YO_LOCK;0;0;0;0;6000;0        0.5   **    P/F     ALL **  ALL
+  21.  MODE_A_YO_LOCK;0;0;0;0;8000;0        0.5   **    P/F     ALL **  ALL
+  22.  MODE_B_YO_LOCK;0;0;0;0;0;0           0.5   **    P/F     ALL **  ALL
+  23.  YO_LOOP_GAIN;0;0;0;0;0;4             0.5   **    P/F     ALL **  ALL
+  24.  YO_LOOP_GAIN;0;0;0;0;0;7             0.5   **    P/F     ALL **  ALL
+  25.  YO_LOOP_GAIN;0;0;0;0;0;8             0.5   **    P/F     ALL **  ALL
+  26.  YO_LOOP_GAIN;0;0;0;0;0;10            0.5   **    P/F     ALL **  ALL
+  27.  FM_ATTEN_REF;0;14;0;0;0;0            2.5   6.5   Vdc     ALL **  ALL
+  28.  FM_ATTEN;0;13;0;12;0;0               -3.0  3.0   dB      ALL **  ALL
+  29.  FM_ATTEN;0;11;0;24;0;0               -3.0  3.0   dB      ALL **  ALL
+  30.  FM_ATTEN;0;7;0;36;0;0                -3.0  3.0   dB      ALL **  ALL
+  31.  FM_ATTEN;0;14;1;6;0;0                -3.0  3.0   dB      ALL **  ALL
+  32.  FM_ATTEN;0;14;2;12;0;0               -3.0  3.0   dB      ALL **  ALL
+  33.  FM_ATTEN;0;14;3;18;0;0               -3.0  3.0   dB      ALL **  ALL
+  34.  FM_ATTEN;0;14;4;24;0;0               -3.0  3.0   dB      ALL **  ALL
+  35.  FM_ATTEN;0;14;8;24;0;0               -3.0  3.0   dB      ALL **  ALL
+  36.  STORE;0;0;0;0;0;0                    **    **    **      ALL **  ALL
+=============================================================================

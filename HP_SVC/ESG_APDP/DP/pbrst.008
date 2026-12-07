@@ -1,0 +1,25 @@
+================================================================================
+
+       TEST 5:   Burst ON/OFF Ratio            [ TEST20 ]          
+
+       MEASUREMENT$;MOD_TYPE$;VERNIER$;RF FREQ (MHZ)                   
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  BURST_ON/OFF_HKUP;0;0;0           **     **   **      **   **    ALL
+   2.  ON/OFF RATIO;BURST;LO;.25         75     **   dB      NON  NO    ALL   
+   3.  ON/OFF RATIO;BURST;LO;10          75     **   dB      NON  NO    ALL   
+   4.  ON/OFF RATIO;BURST;LO;251         75     **   dB      NON  NO    ALL   
+   5.  ON/OFF RATIO;BURST;LO;500         75     **   dB      NON  NO    ALL   
+   6.  ON/OFF RATIO;BURST;LO;1000        75     **   dB      NON  NO    ALL   
+   7.  ON/OFF RATIO;BURST;LO;1500        75     **   dB      NON  NO    ALL   
+   8.  ON/OFF RATIO;BURST;LO;2000        75     **   dB      NON  NO    ALL   
+   9.  ON/OFF RATIO;BURST;LO;2500        75     **   dB      NON  NO    ALL   
+  10.  ON/OFF RATIO;BURST;LO;2750        75     **   dB      NON  NO    ALL   
+  11.  ON/OFF RATIO;BURST;LO;3000        75     **   dB      NON  NO    ALL   
+  12.  ON/OFF RATIO;BURST;LO;3500        60     **   dB      NON  NO    ALL   
+  13.  ON/OFF RATIO;BURST;LO;4000        60     **   dB      NON  NO    ALL   
+  14.  ON/OFF RATIO;BBG;LO;1000          80     **   dB      NON  NO    64TO 
+  15.  STORE;0;0;0                       **    **    **      **   **    ALL   
+
+================================================================================

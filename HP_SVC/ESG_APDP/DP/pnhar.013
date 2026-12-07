@@ -1,0 +1,26 @@
+=============================================================================
+
+       TEST 4:   Spurs                               [ TEST10 ]          
+
+         MEASUREMENT$;VERNIER$;RF FREQ (MHZ);SPUR FREQ (MHZ);INDEX
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  SPUR_HKUP;0;0;0;0                 **    **    **      **   **   ALL
+   2.  BBG 10 SB;MID;951;941;-10         **    -80   dBc     NON  NO   64TO
+   3.  BBG 10 SB;MID;951;961;10          **    -80   dBc     NON  NO   64TO
+   4.  BBG 30 SB;MID;951;921;-30         **    -80   dBc     NON  NO   64TO
+   5.  BBG 30 SB;MID;951;981;30          **    -80   dBc     NON  NO   64TO
+   6.  REF 10 SB;LO;101;91;-10           **    -65   dBc     NON  NO   ALL    
+   7.  REF 10 SB;LO;101;111;+10          **    -65   dBc     NON  NO   ALL    
+   8.  P/S SB;LO;1;1.1;.1                **    -65   dBc     NON  NO   ALL    
+   9.  P/S SB;LO;251;251.1;.1            **    -80   dBc     NON  NO   ALL    
+  10.  P/S SB;LO;351;351.1;.1            **    -80   dBc     NON  NO   ALL    
+  11.  P/S SB;LO;499;499.1;.1            **    -80   dBc     NON  NO   ALL    
+  12.  P/S SB;LO;501;501.1;.1            **    -80   dBc     NON  NO   ALL    
+  13.  P/S SB;LO;1000;1000.1;.1          **    -80   dBc     NON  NO   ALL    
+  14.  P/S SB;LO;1500;1500.1;.1          **    -74   dBc     NON  NO   ALL    
+  15.  RF FEEDTHRU;LO;.25;999.75;0       **    -65   dBc     NON  NO   ALL    
+  16.  LO FEEDTHRU;LO;.25;1000;0         **    -65   dBc     NON  NO   ALL    
+  17.  STORE;0;0;0;0                     **    **    **      **   **   ALL
+=============================================================================

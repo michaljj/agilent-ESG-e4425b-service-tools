@@ -1,0 +1,13 @@
+==============================================================================
+
+       TEST 8:  ET-199 Level Meter Calibration             [ TEST08 ]
+
+       ACTION;
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  LVL_MTR_HKUP                      **    **    **      NON  NO   ALL
+   2.  LEVEL_METER_CAL                   **    **    **      NON  NO   ALL
+   3.  STORE                             **    **    **      NON  NO   ALL
+
+==============================================================================

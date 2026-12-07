@@ -1,0 +1,44 @@
+================================================================================
+
+       TEST 4:   Spurs                               [ TEST10 ]          
+
+       MEASUREMENT$;VERNIER$;RF FREQ (MHZ);SPUR FREQ (MHZ);INDEX
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  SPUR_HKUP;0;0;0;0                 **    **    **      **   **   ALL
+   2.  BBG 10 SB;MID;951;941;-10         **    -80   dBc     NON  NO   64TO
+   3.  BBG 10 SB;MID;951;961;10          **    -80   dBc     NON  NO   64TO
+   4.  BBG 30 SB;MID;951;921;-30         **    -80   dBc     NON  NO   64TO
+   5.  BBG 30 SB;MID;951;981;30          **    -80   dBc     NON  NO   64TO
+   6.  REF 10 SB;LO;101;91;-10           **    -65   dBc     NON  NO   ALL    
+   7.  REF 10 SB;LO;101;111;+10          **    -65   dBc     NON  NO   ALL    
+   8.  P/S SB;LO;1;1.1;.1                **    -65   dBc     NON  NO   ALL    
+   9.  P/S SB;LO;251;251.1;.1            **    -80   dBc     NON  NO   ALL    
+  10.  P/S SB;LO;351;351.1;.1            **    -80   dBc     NON  NO   ALL    
+  11.  P/S SB;LO;499;499.1;.1            **    -80   dBc     NON  NO   ALL    
+  12.  P/S SB;LO;501;501.1;.1            **    -80   dBc     NON  NO   ALL    
+  13.  P/S SB;LO;1000;1000.1;.1          **    -80   dBc     NON  NO   ALL    
+  14.  P/S SB;LO;1500;1500.1;.1          **    -74   dBc     NON  NO   ALL    
+  15.  P/S SB;LO;2000;2000.1;.1          **    -74   dBc     NON  NO   ALL    
+  16.  P/S SB;LO;2500;2500.1;.1          **    -68   dBc     NON  NO   ALL    
+  17.  P/S SB;LO;3000;3000.1;.1          **    -68   dBc     NON  NO   ALL    
+  18.  P/S SB;LO;3500;3500.1;.1          **    -68   dBc     NON  NO   ALL    
+  19.  RF FEEDTHRU;LO;.25;999.75;0       **    -65   dBc     NON  NO   ALL    
+  20.  LO FEEDTHRU;LO;.25;1000;0         **    -65   dBc     NON  NO   ALL    
+  21.  SAMPLER;LO;2556.97132625;.133;0   **    -68   dBc     NON  NO   ALL    
+  22.  SAMPLER;LO;2208.02318621;.133;0   **    -68   dBc     NON  NO   ALL    
+  23.  SAMPLER;LO;2715.14113022;.133;0   **    -68   dBc     NON  NO   ALL    
+  24.  SAMPLER;LO;3404.69041082;.133;0   **    -68   dBc     NON  NO   ALL    
+  25.  FNX250;LO;3833.50025;.133;0       **    -68   dBc     NON  NO   ALL    
+  26.  IFX250;LO;3675.2888125;.133;0     **    -68   dBc     NON  NO   ALL    
+  27.  IFX250;LO;3873.04271875;.133;0    **    -68   dBc     NON  NO   ALL    
+  28.  IFX250;LO;3991.6950625;.133;0     **    -68   dBc     NON  NO   ALL    
+  29.  FNX2.93;LO;2300.10098125;.133;34  **    -68   dBc     NON  NO   ALL    
+  30.  FNX2.93;LO;2334.378325;.133;7     **    -68   dBc     NON  NO   ALL    
+  31.  FNX2.93;LO;2343.1673875;.133;8    **    -68   dBc     NON  NO   ALL    
+  32.  FNX2.93;LO;2386.81973125;.133;13  **    -68   dBc     NON  NO   ALL      
+  33.  FNX2.93;LO;2445.99941875;.133;20  **    -68   dBc     NON  NO   ALL    
+  34.  FNX2.93;LO;2518.9486375;.133;28   **    -68   dBc     NON  NO   ALL    
+  35.  FNX2.93;LO;2554.690825;.133;32    **    -68   dBc     NON  NO   ALL    
+  36.  STORE;0;0;0;0                     **    **    **      **   **   ALL

@@ -1,0 +1,15 @@
+================================================================================
+
+       TEST 7:   RE AM Offset Cal                  [ TEST07 ]          
+
+       MEASUREMENT$;                                                    
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  AM_AUD_PATH_HKUP                  **    **    **      NON  NO   ALL
+   2.  LIN_AM_OFST                       -50   50    DAC #   NON  NO   ALL
+   3.  LIN_BURST_OFST                    -50   50    DAC #   NON  NO   ALL
+   4.  LOG_BURST_OFST                    -50   50    DAC #   NON  NO   ALL
+   5.  STORE                             **    **    **      NON  NO   ALL
+
+================================================================================

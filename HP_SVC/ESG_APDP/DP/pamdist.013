@@ -1,0 +1,24 @@
+================================================================================
+
+       TEST 3:   INTERNAL AM DIST.                   [ TEST04 ]          
+
+       TEST_TYPE$;VERNIER;FREQ(MHz);DEV;RATE;PATH$;SOURCE$             
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  AM_DIS_HKUP;0;0;0;0;0;0            **    **     **     **   **    ALL
+   2.  DIS;HI;.501;30;1;AM1;INT_MOD       0     1.5    %      ALL  NO    ALL   
+   3.  DIS;HI;1;30;1;AM1;INT_MOD          0     1.5    %      ALL  NO    ALL   
+   4.  DIS;HI;5;30;1;AM1;INT_MOD          0     1.5    %      ALL  NO    ALL   
+   5.  DIS;HI;10;30;1;AM1;INT_MOD         0     1.5    %      ALL  NO    ALL   
+   6.  DIS;HI;50;30;1;AM1;INT_MOD         0     1.5    %      ALL  NO    ALL   
+   7.  DIS;HI;100;30;1;AM1;INT_MOD        0     1.5    %      ALL  NO    ALL   
+   8.  DIS;HI;400;30;1;AM1;INT_MOD        0     1.5    %      ALL  NO    ALL   
+   9.  DIS;HI;501;30;1;AM1;INT_MOD        0     1.5    %      ALL  NO    ALL   
+  10.  DIS;HI;1000;30;1;AM1;INT_MOD       0     1.5    %      ALL  NO    ALL   
+  11.  AM_DIS_1;0;0;0;0;0;0               **    **     **     **   **    ALL
+  12.  DIS;HI;1500;30;1;AM1;INT_MOD       0     1.5    %      ALL  NO    ALL   
+  13.  DIS;HI;2000;30;1;AM1;INT_MOD       0     1.5    %      ALL  NO    ALL   
+  14.  STORE;0;0;0;0;0;0                  **    **     **     **   **    ALL
+
+================================================================================

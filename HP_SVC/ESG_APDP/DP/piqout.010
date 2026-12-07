@@ -1,0 +1,25 @@
+
+=============================================================================
+
+       TEST 6:   I/Q MODULATION QUALITY (BBG)        [ TEST34 ]
+
+       Meas_type$;Mod_std$;Filter$;Burst$;Opt_chan$
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  IQOUT_HKUP;0;0;0;0                 **    **    **     ALL  NO   ALL
+   2.  MEAS;TETRA;RNYQ;OFF;EVM            **    **    **     ALL  NO   2054TO
+   3.  EVRM;TETRA;RNYQ;OFF;EVM            **    302   %      ALL  NO   2054TO
+   4.  MEAS;PDC;RNYQ;OFF;EVM              **    **    **     ALL  NO   2054TO
+   5.  EVRM;PDC;RNYQ;OFF;EVM              **    302   %      ALL  NO   2054TO
+   6.  MEAS;NADC;RNYQ;OFF;EVM             **    **    **     ALL  NO   2054TO
+   7.  EVRM;NADC;RNYQ;OFF;EVM             **    302   %      ALL  NO   2054TO
+   8.  MEAS;PHS;RNYQ;OFF;EVM              **    **    **     ALL  NO   2054TO
+   9.  EVRM;PHS;RNYQ;OFF;EVM              **    302   %      ALL  NO   2054TO
+  10.  MEAS;GSM;GAUS;OFF;EVM              **    **    **     ALL  NO   2054TO
+  11.  PEPK;GSM;GAUS;OFF;EVM              **    322   Deg    ALL  NO   2054TO
+  12.  PERM;GSM;GAUS;OFF;EVM              **    324   Deg    ALL  NO   2054TO
+  13.  MEAS;DECT;GAUS;OFF;EVM             **    **    **     ALL  NO   2054TO
+  14.  DEV1;DECT;GAUS;OFF;EVM             341   342   KHz    ALL  NO   2054TO
+  15.  DEV2;DECT;GAUS;OFF;EVM             341   342   KHz    ALL  NO   2054TO
+  16.  STORE;0;0;0;0                      **    **    **     ALL  NO   ALL

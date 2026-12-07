@@ -1,0 +1,15 @@
+============================================================================
+
+       TEST 18:  YD - FM/PM YO Freq Comp Cal         [ TEST36 ]          
+
+       ACTION;                                                    
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+    1. HOOKUP                             **    **    **      ALL  NO   ALL
+    2. YO_FREQ_COMP_CAL                   0.5   1.0   P/F     ALL  NO   ALL
+    3. FREQ_COMP_LO_ERROR                -1.0   1.0   dB      ALL  NO   ALL
+    4. FREQ_COMP_HI_ERROR                -1.0   1.0   dB      ALL  NO   ALL
+    5. STORE                              **    **    **      ALL  NO   ALL
+
+============================================================================

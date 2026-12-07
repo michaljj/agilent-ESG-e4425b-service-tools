@@ -1,0 +1,35 @@
+=============================================================================
+
+       TEST 8:   CDMA Spectral Regrowth (UND)        [ TEST35 ]          
+
+       MEASUREMENT$;WAVEFORM$;VERNIER$;FREQ(MHZ);OFFSET(MHZ)           
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  ACP_HKUP;0;0;0;0                  **    **    **      NON  NO   ALL
+   2.  REGROWTH;REV;HI;30;-.885          **    -70.0 dB      NON  NO   ALL
+   3.  REGROWTH;REV;HI;30;.885           **    -70.0 dB      NON  NO   ALL
+   4.  REGROWTH;REV;HI;200;-.885         **    -70.0 dB      NON  NO   ALL
+   5.  REGROWTH;REV;HI;200;.885          **    -70.0 dB      NON  NO   ALL
+   6.  REGROWTH;REV;HI;1000;-.885        **    -70.0 dB      NON  NO   ALL
+   7.  REGROWTH;REV;HI;1000;.885         **    -70.0 dB      NON  NO   ALL
+   8.  REGROWTH;REV;HI;2000;-.885        **    -70.0 dB      NON  NO   ALL
+   9.  REGROWTH;REV;HI;2000;.885         **    -70.0 dB      NON  NO   ALL
+  10.  REGROWTH;FWD9;HI;30;-.885         **    -70.0 dB      NON  NO   ALL
+  11.  REGROWTH;FWD9;HI;30;.885          **    -70.0 dB      NON  NO   ALL
+  12.  REGROWTH;FWD9;HI;200;-.885        **    -70.0 dB      NON  NO   ALL
+  13.  REGROWTH;FWD9;HI;200;.885         **    -70.0 dB      NON  NO   ALL
+  14.  REGROWTH;FWD9;HI;1000;-.885       **    -70.0 dB      NON  NO   ALL
+  15.  REGROWTH;FWD9;HI;1000;.885        **    -70.0 dB      NON  NO   ALL
+  16.  REGROWTH;FWD9;HI;2000;-.885       **    -70.0 dB      NON  NO   ALL
+  17.  REGROWTH;FWD9;HI;2000;.885        **    -70.0 dB      NON  NO   ALL
+  18.  REGROWTH;FWD64;HI;30;-.885        **    -70.0 dB      NON  NO   ALL
+  19.  REGROWTH;FWD64;HI;30;.885         **    -70.0 dB      NON  NO   ALL
+  20.  REGROWTH;FWD64;HI;200;-.885       **    -70.0 dB      NON  NO   ALL
+  21.  REGROWTH;FWD64;HI;200;.885        **    -70.0 dB      NON  NO   ALL
+  22.  REGROWTH;FWD64;HI;1000;-.885      **    -70.0 dB      NON  NO   ALL
+  23.  REGROWTH;FWD64;HI;1000;.885       **    -70.0 dB      NON  NO   ALL
+  24.  REGROWTH;FWD64;HI;2000;-.885      **    -70.0 dB      NON  NO   ALL
+  25.  REGROWTH;FWD64;HI;2000;.885       **    -70.0 dB      NON  NO   ALL
+  26.  STORE;0;0;0;0                     **    **    **      NON  NO   ALL
+=============================================================================

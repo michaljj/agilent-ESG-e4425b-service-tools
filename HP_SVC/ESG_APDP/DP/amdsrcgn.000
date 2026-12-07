@@ -1,0 +1,18 @@
+================================================================================
+
+       TEST 14:  RE - Mod Source Rel Gain Cal        [ TEST14 ]          
+
+                ACTION;
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  HOOKUP                             **    **    NONE    NON  NO   ALL
+   2.  INT_MOD_CAL                        1.07  1.20  NONE    NON  NO   ALL
+   3.  EXT1_MOD_CAL                       1.07  1.20  NONE    NON  NO   ALL
+   4.  EXT2_MOD_CAL                       1.07  1.20  NONE    NON  NO   ALL
+   5.  OFF_MOD_CAL                        0.99  1.20  NONE    NON  NO   ALL
+   6.  STORE                              **    **    NONE    NON  NO   ALL
+
+================================================================================
+
+

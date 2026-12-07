@@ -1,0 +1,10 @@
+# Preserve unmodified third-party binaries, datapacks, memory dumps, and Ghidra databases byte-for-byte
+HP_SVC/** binary
+HP_SVC.gpr binary
+HP_SVC.rep/** binary
+firmware_re/firmware/** binary
+firmware_re/memory/*.bin binary
+firmware_re/memory/*.BIN binary
+firmware_re/ghidra/E4425B.gpr binary
+firmware_re/ghidra/E4425B.rep/** binary
+esg_svc/re/scpi_commands.txt binary

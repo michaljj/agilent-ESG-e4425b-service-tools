@@ -1,0 +1,26 @@
+================================================================================
+
+       TEST 5:   INTERNAL FM DIST.                   [ TEST03 ]          
+
+       TEST_TYPE$;FREQ(MHZ);DEV(khz);RATE(KHZ);PATH$;SOURCE$           
+
+DPT #          DATAPOINT NAME             LL    UL   UNITS   PRT  RDC  OPTION
+-----  --------------------------------  ----- ----- ------  ---  ---  -------
+   1.  FM_DIS_HKUP;0;0;0;0;0              **     **    **      **   **   ALL
+   2.  DIS;500.001;100;1;FM1;INT_MOD       0     1     %       ALL  NO   ALL    
+   3.  DIS;550;100;1;FM1;INT_MOD           0     1     %       ALL  NO   ALL    
+   4.  DIS;650;100;1;FM1;INT_MOD           0     1     %       ALL  NO   ALL    
+   5.  DIS;750;100;1;FM1;INT_MOD           0     1     %       ALL  NO   ALL    
+   6.  DIS;850;100;1;FM1;INT_MOD           0     1     %       ALL  NO   ALL    
+   7.  DIS;950;100;1;FM1;INT_MOD           0     1     %       ALL  NO   ALL    
+   8.  DIS;1050;100;1;FM1;INT_MOD          0     1     %       ALL  NO   ALL    
+   9.  DIS;500.001;100;1;FM2;INT_MOD       0     1     %       ALL  NO   ALL    
+  10.  DIS;550;100;1;FM2;INT_MOD           0     1     %       ALL  NO   ALL    
+  11.  DIS;650;100;1;FM2;INT_MOD           0     1     %       ALL  NO   ALL    
+  12.  DIS;750;100;1;FM2;INT_MOD           0     1     %       ALL  NO   ALL    
+  13.  DIS;850;100;1;FM2;INT_MOD           0     1     %       ALL  NO   ALL    
+  14.  DIS;950;100;1;FM2;INT_MOD           0     1     %       ALL  NO   ALL    
+  15.  DIS;1050;100;1;FM2;INT_MOD          0     1     %       ALL  NO   ALL    
+  16.  STORE;0;0;0;0;0                    **     **    **      **   **   ALL
+
+================================================================================
